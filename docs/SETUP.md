@@ -27,7 +27,13 @@ is installed afterwards - don't trust it; check for the executable instead. Inst
 1. Download Unity Hub from <https://unity.com/download> and install it.
 2. Sign in and activate a **Personal** licence (free under $200K revenue or funding; the
    runtime fee was cancelled in September 2024).
-3. Install **Unity 6.3 LTS**, with the **Windows Build Support (IL2CPP)** module.
+3. Install **Unity 6.3 LTS** - version string `6000.3.x`, currently `6000.3.22f1` - with the
+   **Windows Build Support (IL2CPP)** module.
+
+   Take the LTS line specifically. The Hub will happily offer `6000.5` (Unity 6.5), which is
+   an Update release with a much shorter support window; 6.3 LTS is supported until December
+   2027, and Asset Store packages track LTS more reliably. `6000.6` and `6000.7` are beta and
+   alpha.
 4. In the Hub, create a project with the **Universal 3D** template at any temporary path -
    this is only to get correctly versioned URP settings.
 5. Copy `ProjectSettings/` and `Packages/` from that temporary project into this repo root,
