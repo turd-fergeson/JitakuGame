@@ -8,9 +8,9 @@ recorded voiceover, imported content, or save files in the wild.
 | Thing | Pattern | Example |
 | --- | --- | --- |
 | Location | `location_<place>` | `location_dockyard` |
-| Location scene | `Location_<location id>` | `Location_location_dockyard` |
+| Location scene | `Location_<place>` | `Location_dockyard` |
 | Arena | `arena_<biome or place>` | `arena_dockyard` |
-| Arena scene | `Arena_<arena id>` | `Arena_arena_dockyard` |
+| Arena scene | `Arena_<place>` | `Arena_dockyard` |
 | Encounter | `encounter_<place>_<what>` | `encounter_dockyard_ambush` |
 | Hotspot | `<location id>_hotspot_<nn>` | `location_dockyard_hotspot_03` |
 | Quest | `quest.<snake_case>` | `quest.missing_ledger` |

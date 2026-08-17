@@ -71,7 +71,7 @@ namespace Jitaku.Editor
 
         private void Create()
         {
-            var sceneName = $"Arena_{_arenaId}";
+            var sceneName = SceneNameFor(_arenaId);
             var scenePath = Path.Combine(ScenesFolder, sceneName + ".unity").Replace('\\', '/');
 
             if (File.Exists(scenePath)
@@ -176,6 +176,20 @@ namespace Jitaku.Editor
             floor.transform.position = definition.GridOrigin + new Vector3(width * 0.5f, -0.05f, depth * 0.5f);
         }
 
+        /// <summary>
+        /// Ids already carry their kind, so "arena_dockyard" becomes "Arena_dockyard" rather
+        /// than "Arena_arena_dockyard".
+        /// </summary>
+        private static string SceneNameFor(string arenaId)
+        {
+            const string prefix = "arena_";
+            var bare = arenaId.StartsWith(prefix, System.StringComparison.OrdinalIgnoreCase)
+                ? arenaId.Substring(prefix.Length)
+                : arenaId;
+
+            return $"Arena_{bare}";
+        }
+
         private static void AssignSerialized(Object target, string propertyName, Object value)
         {
             var serialized = new SerializedObject(target);
@@ -189,6 +203,16 @@ namespace Jitaku.Editor
 
             property.objectReferenceValue = value;
             serialized.ApplyModifiedPropertiesWithoutUndo();
+
+            // A silently unassigned reference costs more to diagnose in the inspector than it
+            // does to check here.
+            if (new SerializedObject(target).FindProperty(propertyName).objectReferenceValue == null
+                && value != null)
+            {
+                Debug.LogError(
+                    $"[Jitaku] Failed to assign '{propertyName}' on {target.GetType().Name}; "
+                    + $"set it to '{value.name}' by hand in the inspector.", target);
+            }
         }
     }
 }

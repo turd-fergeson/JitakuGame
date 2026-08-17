@@ -65,7 +65,7 @@ namespace Jitaku.Editor
 
         private void Create()
         {
-            var sceneName = $"Location_{_locationId}";
+            var sceneName = SceneNameFor(_locationId);
             var scenePath = Path.Combine(ScenesFolder, sceneName + ".unity").Replace('\\', '/');
 
             if (File.Exists(scenePath)
@@ -204,6 +204,20 @@ namespace Jitaku.Editor
             AssignSerialized(component, "hotspotId", $"{_locationId}_hotspot_{index:00}");
         }
 
+        /// <summary>
+        /// Ids already carry their kind, so "location_dockyard" becomes "Location_dockyard"
+        /// rather than "Location_location_dockyard".
+        /// </summary>
+        private static string SceneNameFor(string locationId)
+        {
+            const string prefix = "location_";
+            var bare = locationId.StartsWith(prefix, System.StringComparison.OrdinalIgnoreCase)
+                ? locationId.Substring(prefix.Length)
+                : locationId;
+
+            return $"Location_{bare}";
+        }
+
         private static void AssignSerialized(Object target, string propertyName, Object value)
         {
             var serialized = new SerializedObject(target);
@@ -217,6 +231,16 @@ namespace Jitaku.Editor
 
             property.objectReferenceValue = value;
             serialized.ApplyModifiedPropertiesWithoutUndo();
+
+            // A silently unassigned reference costs more to diagnose in the inspector than it
+            // does to check here.
+            if (new SerializedObject(target).FindProperty(propertyName).objectReferenceValue == null
+                && value != null)
+            {
+                Debug.LogError(
+                    $"[Jitaku] Failed to assign '{propertyName}' on {target.GetType().Name}; "
+                    + $"set it to '{value.name}' by hand in the inspector.", target);
+            }
         }
 
         private static void AssignSerialized(Object target, string propertyName, string value)
