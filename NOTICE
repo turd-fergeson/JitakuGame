@@ -1,0 +1,30 @@
+This work includes material from the System Reference Document 5.2 ("SRD 5.2")
+by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The
+SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International
+License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+--------------------------------------------------------------------------------
+Notes for maintainers (not part of the required attribution statement)
+--------------------------------------------------------------------------------
+
+The attribution statement above is reproduced verbatim as required by Wizards of
+the Coast. Do not edit its wording.
+
+It must be displayed in the shipped game (credits screen is the normal place)
+as well as in this repository.
+
+Permitted:
+  - Using the 5e rules content contained in the SRD.
+  - Stating that this work is "compatible with fifth edition" or "5E compatible".
+
+Not permitted:
+  - Any other attribution to Wizards of the Coast or its affiliates.
+  - Use of the "Dungeons & Dragons" or "D&D" names or logos as branding.
+  - Content that is not in the SRD. This includes setting lore, named
+    characters, and iconic monsters such as beholders, mind flayers, and
+    displacer beasts.
+
+Because SRD 5.2 is published under CC-BY-4.0, this permission is irrevocable.
+
+See docs/legal/ip-checklist.md for the working checklist, including the separate
+question of rights to the shared campaign world.

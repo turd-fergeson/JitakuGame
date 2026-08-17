@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Downloads SRD content from Open5e and caches it as JSON under Assets/Data/Raw.
+    The Unity-side importer (Assets/Editor/SrdContentImporter.cs) turns that cache into
+    ScriptableObjects. Two steps rather than one so the network call is not part of an
+    editor workflow, and so the cache can be inspected and diffed before import.
+
+    Run it with "dotnet run" from the tools/SrdFetch folder.
+  -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Jitaku.Tools.SrdFetch</RootNamespace>
+    <AssemblyName>SrdFetch</AssemblyName>
+  </PropertyGroup>
+
+</Project>

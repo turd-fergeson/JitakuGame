@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Runs the rules test suite from the command line with `dotnet test`, compiling the
+    exact same sources Unity compiles. This is the reason the rules assembly is kept
+    free of UnityEngine: the whole 5e layer is verifiable without opening the editor.
+
+    The same test files also run inside Unity's Test Runner via
+    Assets/Rules.Tests/Jitaku.Rules.Tests.asmdef, so there is one suite, not two.
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <!-- Unity 6 compiles C# 9. Pinning it here stops tests from using syntax Unity rejects. -->
+    <LangVersion>9.0</LangVersion>
+    <AssemblyName>Jitaku.Rules.Tests</AssemblyName>
+    <RootNamespace>Jitaku.Rules.Tests</RootNamespace>
+    <IsPackable>false</IsPackable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateProgramFile>true</GenerateProgramFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Assets\Rules\**\*.cs" Link="Rules\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\Assets\Rules.Tests\**\*.cs" Link="Rules.Tests\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- NUnit 3.x to stay API-compatible with the NUnit that ships inside Unity. -->
+    <PackageReference Include="NUnit" Version="3.14.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.5.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+  </ItemGroup>
+
+</Project>

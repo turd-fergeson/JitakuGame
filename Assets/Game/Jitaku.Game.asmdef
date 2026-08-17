@@ -1,0 +1,27 @@
+{
+    "name": "Jitaku.Game",
+    "rootNamespace": "Jitaku.Game",
+    "references": [
+        "Jitaku.Rules"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.nuget.newtonsoft-json",
+            "expression": "3.0.0",
+            "define": "NEWTONSOFT_JSON"
+        },
+        {
+            "name": "com.unity.addressables",
+            "expression": "1.21.0",
+            "define": "ADDRESSABLES"
+        }
+    ],
+    "noEngineReferences": false
+}
