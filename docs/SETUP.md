@@ -21,7 +21,8 @@ cd tools; dotnet test
 ## Step 1 - Unity
 
 `winget install Unity.UnityHub` reported success but installed nothing usable, which is
-normal for the Hub when it cannot elevate. Install it by hand:
+normal for the Hub when it cannot elevate. Note that `winget list` will still claim the Hub
+is installed afterwards - don't trust it; check for the executable instead. Install by hand:
 
 1. Download Unity Hub from <https://unity.com/download> and install it.
 2. Sign in and activate a **Personal** licence (free under $200K revenue or funding; the
@@ -42,19 +43,21 @@ prefabs stay diffable. No manual step needed.
 
 ### Packages to add
 
-Package Manager - **Install package by name**. Letting Unity resolve versions avoids
-pinning something incompatible with 6.3:
+Run **Jitaku - Install Required Packages** from the menu bar. It installs whatever is
+missing, requesting names without versions so Unity resolves what fits your editor rather
+than pinning something incompatible.
 
 | Package | Why |
 | --- | --- |
-| `com.unity.probuilder` | arena blockout. **Use 6.1.2 or later** - 6.1.0 and 6.1.1 break scene view rendering on import |
+| `com.unity.probuilder` | arena blockout. **Use 6.1.2 or later** - 6.1.0 and 6.1.1 break scene view rendering on import, and the menu item warns you if you land on one |
 | `com.unity.ai.navigation` | NavMesh baking for overworld click-to-move |
 | `com.unity.addressables` | VO and art streaming; also pulls in Newtonsoft Json |
 | `com.unity.nuget.newtonsoft-json` | save files and the SRD importer both need it |
 | `com.unity.test-framework` | usually present already; runs the rules tests in-editor |
 
-The `Jitaku.Game` assembly declares version defines, so `NEWTONSOFT_JSON` and
-`ADDRESSABLES` switch on by themselves once those packages are present.
+If it fails, add the same names by hand in Window - Package Manager - Install package by
+name. Either way the `Jitaku.Game` assembly declares version defines, so `NEWTONSOFT_JSON`
+and `ADDRESSABLES` switch on by themselves once the packages are present.
 
 ### One project setting to change by hand
 
@@ -94,13 +97,17 @@ the reason for this combination.
 
 ## Step 4 - first run
 
-1. **Jitaku - Location Tool**, create `location_dockyard`. Add a NavMeshSurface to the
+1. **Jitaku - SRD Content Importer** to turn the cached JSON in `Assets/Data/Raw` into
+   ScriptableObjects. If that folder is empty, refill it with
+   `dotnet run --project tools/SrdFetch` - it is gitignored on purpose, since regenerating it
+   is cheaper than versioning it.
+2. **Jitaku - Location Tool**, create `location_dockyard`. Add a NavMeshSurface to the
    ground and bake.
-2. **Jitaku - Arena Tool**, create `arena_dockyard`.
-3. Add both scenes to **Build Settings**.
-4. Create a `CharacterDefinition` for the protagonist (**Create - Jitaku - Character
+3. **Jitaku - Arena Tool**, create `arena_dockyard`.
+4. Add both scenes to **Build Settings**.
+5. Create a `CharacterDefinition` for the protagonist (**Create - Jitaku - Character
    Definition**) and assign it to `GameSession`'s starting party.
-5. Assign debug party and enemy definitions on the arena's `EncounterRunner`, then press
+6. Assign debug party and enemy definitions on the arena's `EncounterRunner`, then press
    play in the arena scene. Combat runs standalone there, with a debug console - build it
    there before it ever touches story content.
 
