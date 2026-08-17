@@ -78,6 +78,12 @@ tools/**/TestResults/
 # `dotnet run --project tools/SrdFetch` rather than committing it.
 # ---------------------------------------------------------------
 /[Aa]ssets/[Dd]ata/[Rr]aw/*.json
+/[Aa]ssets/[Dd]ata/[Rr]aw/*.json.meta
+
+# ---------------------------------------------------------------
+# Unity 6.5 emits an .slnx solution alongside the old .sln
+# ---------------------------------------------------------------
+*.slnx
 
 # ---------------------------------------------------------------
 # OS noise

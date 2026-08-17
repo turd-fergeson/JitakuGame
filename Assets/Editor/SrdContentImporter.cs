@@ -330,7 +330,7 @@ namespace Jitaku.Editor
                     continue;
                 }
 
-                var listedBonus = property.Value.Value<int?>() ?? 0;
+                var listedBonus = property.Value.ToObject<int?>() ?? 0;
                 var ability = Skills.AbilityFor(skill);
                 var abilityScore = serialized.FindProperty(ability.ToString().ToLowerInvariant()).intValue;
                 var abilityModifier = AbilityScores.ModifierForScore(abilityScore);
