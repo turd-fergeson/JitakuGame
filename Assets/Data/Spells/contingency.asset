@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: contingency
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: contingency
+  displayName: Contingency
+  level: 6
+  school: Evocation
+  castingTime: 10 minutes
+  range: Self
+  duration: 10 days
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Wizard
+  description: Choose a spell of 5th level or lower that you can cast, that has a
+    casting time of 1 action, and that can target you. You cast that spell-called
+    the contingent spell-as part of casting contingency, expending spell slots for
+    both, but the contingent spell doesn't come into effect. Instead, it takes effect
+    when a certain circumstance occurs. You describe that circumstance when you cast
+    the two spells. For example, a contingency cast with water breathing might stipulate
+    that water breathing comes into effect when you are engulfed in water or a similar
+    liquid. The contingent spell takes effect immediately after the circumstance
+    is met for the first time, whether or not you want it to. and then contingency
+    ends. The contingent spell takes effect only on you, even if it can normally
+    target others. You can use only one contingency spell at a time. If you cast
+    this spell again, the effect of another contingency spell on you ends. Also,
+    contingency ends on you if its material component is ever not on your person.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

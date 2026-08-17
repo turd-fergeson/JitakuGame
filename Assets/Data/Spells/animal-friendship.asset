@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: animal-friendship
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: animal-friendship
+  displayName: Animal Friendship
+  level: 1
+  school: Enchantment
+  castingTime: 1 action
+  range: 30 feet
+  duration: 24 hours
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Bard, Druid, Ranger, Ritual Caster
+  description: This spell lets you convince a beast that you mean it no harm. Choose
+    a beast that you can see within range. It must see and hear you. If the beast's
+    Intelligence is 4 or higher, the spell fails. Otherwise, the beast must succeed
+    on a Wisdom saving throw or be charmed by you for the spell's duration. If you
+    or one of your companions harms the target, the spells ends.
+  higherLevel: When you cast this spell using a spell slot of 2nd level or higher,
+    you can affect one additional beast for each slot level above 1st.
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

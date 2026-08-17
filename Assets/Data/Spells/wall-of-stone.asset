@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: wall-of-stone
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: wall-of-stone
+  displayName: Wall of Stone
+  level: 5
+  school: Evocation
+  castingTime: 1 action
+  range: 120 feet
+  duration: Up to 10 minutes
+  components: V, S, M
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Druid, Sorcerer, Wizard
+  description: A nonmagical wall of solid stone springs into existence at a point
+    you choose within range. The wall is 6 inches thick and is composed of ten 10-foot-by-10-foot
+    panels. Each panel must be contiguous with at least one other panel. Alternatively,
+    you can create 10-foot-by-20-foot panels that are only 3 inches thick. If the
+    wall cuts through a creature's space when it appears, the creature is pushed
+    to one side of the wall (your choice). If a creature would be surrounded on all
+    sides by the wall (or the wall and another solid surface), that creature can
+    make a dexterity saving throw. On a success, it can use its reaction to move
+    up to its speed so that it is no longer enclosed by the wall. The wall can have
+    any shape you desire, though it can't occupy the same space as a creature or
+    object. The wall doesn't need to be vertical or rest on any firm foundation.
+    It must, however, merge with and be solidly supported by existing stone. Thus,
+    you can use this spell to bridge a chasm or create a ramp. If you create a span
+    greater than 20 feet in length, you must halve the size of each panel to create
+    supports. You can crudely shape the wall to create crenellations, battlements,
+    and so on. The wall is an object made of stone that can be damaged and thus breached.
+    Each panel has AC 15 and 30 hit points per inch of thickness. Reducing a panel
+    to 0 hit points destroys it and might cause connected panels to collapse at the
+    DM's discretion. If you maintain your concentration on this spell for its whole
+    duration, the wall becomes permanent and can't be dispelled. Otherwise, the wall
+    disappears when the spell ends.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

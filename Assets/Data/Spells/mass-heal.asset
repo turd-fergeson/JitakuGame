@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: mass-heal
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: mass-heal
+  displayName: Mass Heal
+  level: 9
+  school: Conjuration
+  castingTime: 1 action
+  range: 60 feet
+  duration: Instantaneous
+  components: V, S
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Cleric
+  description: A flood of healing energy flows from you into injured creatures around
+    you. You restore up to 700 hit points, divided as you choose among any number
+    of creatures that you can see within range. Creatures healed by this spell are
+    also cured of all diseases and any effect making them blinded or deafened. This
+    spell has no effect on undead or constructs.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

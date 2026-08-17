@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: illusory-script
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: illusory-script
+  displayName: Illusory Script
+  level: 1
+  school: Illusion
+  castingTime: 1 minute
+  range: Touch
+  duration: 10 days
+  components: S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 1
+  classes: Bard, Ritual Caster, Warlock, Wizard
+  description: You write on parchment, paper, or some other suitable writing material
+    and imbue it with a potent illusion that lasts for the duration. To you and any
+    creatures you designate when you cast the spell, the writing appears normal,
+    written in your hand, and conveys whatever meaning you intended when you wrote
+    the text. To all others, the writing appears as if it were written in an unknown
+    or magical script that is unintelligible. Alternatively, you can cause the writing
+    to appear to be an entirely different message, written in a different hand and
+    language, though the language must be one you know. Should the spell be dispelled,
+    the original script and the illusion both disappear. A creature with truesight
+    can read the hidden message.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

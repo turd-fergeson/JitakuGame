@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: comprehend-languages
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: comprehend-languages
+  displayName: Comprehend Languages
+  level: 1
+  school: Divination
+  castingTime: 1 action
+  range: Self
+  duration: 1 hour
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 1
+  classes: Bard, Ritual Caster, Sorcerer, Warlock, Wizard
+  description: For the duration, you understand the literal meaning of any spoken
+    language that you hear. You also understand any written language that you see,
+    but you must be touching the surface on which the words are written. It takes
+    about 1 minute to read one page of text. This spell doesn't decode secret messages
+    in a text or a glyph, such as an arcane sigil, that isn't part of a written language.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

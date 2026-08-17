@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: color-spray
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: color-spray
+  displayName: Color Spray
+  level: 1
+  school: Illusion
+  castingTime: 1 action
+  range: Self
+  duration: 1 round
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Sorcerer, Wizard
+  description: A dazzling array of flashing, colored light springs from your hand.
+    Roll 6d10; the total is how many hit points of creatures this spell can effect.
+    Creatures in a 15-foot cone originating from you are affected in ascending order
+    of their current hit points (ignoring unconscious creatures and creatures that
+    can't see). Starting with the creature that has the lowest current hit points,
+    each creature affected by this spell is blinded until the spell ends. Subtract
+    each creature's hit points from the total before moving on to the creature with
+    the next lowest hit points. A creature's hit points must be equal to or less
+    than the remaining total for that creature to be affected.
+  higherLevel: When you cast this spell using a spell slot of 2nd level or higher,
+    roll an additional 2d10 for each slot level above 1st.
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

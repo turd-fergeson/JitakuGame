@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: sending
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: sending
+  displayName: Sending
+  level: 3
+  school: Evocation
+  castingTime: 1 action
+  range: Unlimited
+  duration: 1 round
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Bard, Cleric, Warlock, Wizard
+  description: You send a short message of twenty-five words or less to a creature
+    with which you are familiar. The creature hears the message in its mind, recognizes
+    you as the sender if it knows you, and can answer in a like manner immediately.
+    The spell enables creatures with Intelligence scores of at least 1 to understand
+    the meaning of your message. You can send the message across any distance and
+    even to other planes of existence, but if the target is on a different plane
+    than you, there is a 5 percent chance that the message doesn't arrive.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

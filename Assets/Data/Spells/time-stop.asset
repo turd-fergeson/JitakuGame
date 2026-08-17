@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: time-stop
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: time-stop
+  displayName: Time Stop
+  level: 9
+  school: Transmutation
+  castingTime: 1 action
+  range: Self
+  duration: Instantaneous
+  components: V
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Sorcerer, Wizard
+  description: You briefly stop the flow of time for everyone but yourself. No time
+    passes for other creatures, while you take 1d4 + 1 turns in a row, during which
+    you can use actions and move as normal. This spell ends if one of the actions
+    you use during this period, or any effects that you create during this period,
+    affects a creature other than you or an object being worn or carried by someone
+    other than you. In addition, the spell ends if you move to a place more than
+    1,000 feet from the location where you cast it.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

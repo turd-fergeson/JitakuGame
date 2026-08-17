@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: conjure-animals
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: conjure-animals
+  displayName: Conjure Animals
+  level: 3
+  school: Conjuration
+  castingTime: 1 action
+  range: 60 feet
+  duration: Up to 1 hour
+  components: V, S
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Druid, Ranger
+  description: "You summon fey spirits that take the form of beasts and appear in
+    unoccupied spaces that you can see within range. Choose one of the following
+    options for what appears: \n- One beast of challenge rating 2 or lower \n- Two
+    beasts of challenge rating 1 or lower \n- Four beasts of challenge rating 1/2
+    or lower \n- Eight beasts of challenge rating 1/4 or lower \n- Each beast is
+    also considered fey, and it disappears when it drops to 0 hit points or when
+    the spell ends. The summoned creatures are friendly to you and your companions.
+    Roll initiative for the summoned creatures as a group, which has its own turns.
+    They obey any verbal commands that you issue to them (no action required by you).
+    If you don't issue any commands to them, they defend themselves from hostile
+    creatures, but otherwise take no actions. The DM has the creatures' statistics."
+  higherLevel: 'When you cast this spell using certain higher-level spell slots,
+    you choose one of the summoning options above, and more creatures appear: twice
+    as many with a 5th-level slot, three times as many with a 7th-level, and four
+    times as many with a 9th-level slot.'
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

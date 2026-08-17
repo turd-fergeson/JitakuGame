@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 681f294323866524294915f9b54435f2, type: 3}
+  m_Name: barbed-devil
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.CharacterDefinition
+  characterId: barbed-devil
+  displayName: Barbed Devil
+  className: Medium Fiend
+  level: 5
+  strength: 16
+  dexterity: 17
+  constitution: 18
+  intelligence: 12
+  wisdom: 14
+  charisma: 14
+  maxHitPoints: 110
+  armorClass: 15
+  speedFeet: 30
+  skills:
+  - skill: 4
+    tier: 1
+  - skill: 6
+    tier: 1
+  - skill: 11
+    tier: 2
+  savingThrows: 00000000020000000400000005000000
+  spellSlotsByLevel: 
+  weapon:
+    weaponName: Claw
+    attackAbility: 1
+    damageExpression: 1d6+3
+    reachFeet: 5
+    isRanged: 0
+    proficient: 1
+    addAbilityModifierToDamage: 0
+  combatPrefab: {fileID: 0}
+  portrait: {fileID: 0}

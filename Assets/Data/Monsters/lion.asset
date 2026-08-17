@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 681f294323866524294915f9b54435f2, type: 3}
+  m_Name: lion
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.CharacterDefinition
+  characterId: lion
+  displayName: Lion
+  className: Large Beast
+  level: 1
+  strength: 17
+  dexterity: 15
+  constitution: 13
+  intelligence: 3
+  wisdom: 12
+  charisma: 8
+  maxHitPoints: 26
+  armorClass: 12
+  speedFeet: 50
+  skills:
+  - skill: 11
+    tier: 1
+  - skill: 16
+    tier: 2
+  savingThrows: 
+  spellSlotsByLevel: 
+  weapon:
+    weaponName: Bite
+    attackAbility: 0
+    damageExpression: 1d8+3
+    reachFeet: 5
+    isRanged: 0
+    proficient: 1
+    addAbilityModifierToDamage: 0
+  combatPrefab: {fileID: 0}
+  portrait: {fileID: 0}

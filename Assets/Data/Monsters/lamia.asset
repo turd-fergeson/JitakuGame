@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 681f294323866524294915f9b54435f2, type: 3}
+  m_Name: lamia
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.CharacterDefinition
+  characterId: lamia
+  displayName: Lamia
+  className: Large Monstrosity
+  level: 1
+  strength: 16
+  dexterity: 13
+  constitution: 15
+  intelligence: 14
+  wisdom: 15
+  charisma: 16
+  maxHitPoints: 97
+  armorClass: 13
+  speedFeet: 30
+  skills:
+  - skill: 4
+    tier: 2
+  - skill: 6
+    tier: 1
+  - skill: 16
+    tier: 1
+  savingThrows: 
+  spellSlotsByLevel: 
+  weapon:
+    weaponName: Claws
+    attackAbility: 0
+    damageExpression: 2d10+3
+    reachFeet: 5
+    isRanged: 0
+    proficient: 1
+    addAbilityModifierToDamage: 0
+  combatPrefab: {fileID: 0}
+  portrait: {fileID: 0}

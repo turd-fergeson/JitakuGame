@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: dancing-lights
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: dancing-lights
+  displayName: Dancing Lights
+  level: 0
+  school: Evocation
+  castingTime: 1 action
+  range: 120 feet
+  duration: Up to 1 minute
+  components: V, S, M
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Bard, Sorcerer, Wizard
+  description: You create up to four torch-sized lights within range, making them
+    appear as torches, lanterns, or glowing orbs that hover in the air for the duration.
+    You can also combine the four lights into one glowing vaguely humanoid form of
+    Medium size. Whichever form you choose, each light sheds dim light in a 10-foot
+    radius. As a bonus action on your turn, you can move the lights up to 60 feet
+    to a new spot within range. A light must be within 20 feet of another light created
+    by this spell, and a light winks out if it exceeds the spell's range.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

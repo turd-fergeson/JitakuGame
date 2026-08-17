@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: enthrall
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: enthrall
+  displayName: Enthrall
+  level: 2
+  school: Enchantment
+  castingTime: 1 action
+  range: 60 feet
+  duration: 1 minute
+  components: V, S
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Bard, Warlock
+  description: You weave a distracting string of words, causing creatures of your
+    choice that you can see within range and that can hear you to make a wisdom saving
+    throw. Any creature that can't be charmed succeeds on this saving throw automatically,
+    and if you or your companions are fighting a creature, it has advantage on the
+    save. On a failed save, the target has disadvantage on Wisdom (Perception) checks
+    made to perceive any creature other than you until the spell ends or until the
+    target can no longer hear you. The spell ends if you are incapacitated or can
+    no longer speak.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

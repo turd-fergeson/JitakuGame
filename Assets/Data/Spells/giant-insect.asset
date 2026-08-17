@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: giant-insect
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: giant-insect
+  displayName: Giant Insect
+  level: 4
+  school: Transmutation
+  castingTime: 1 action
+  range: 30 feet
+  duration: Up to 10 minutes
+  components: V, S
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Druid
+  description: You transform up to ten centipedes, three spiders, five wasps, or
+    one scorpion within range into giant versions of their natural forms for the
+    duration. A centipede becomes a giant centipede, a spider becomes a giant spider,
+    a wasp becomes a giant wasp, and a scorpion becomes a giant scorpion. Each creature
+    obeys your verbal commands, and in combat, they act on your turn each round.
+    The DM has the statistics for these creatures and resolves their actions and
+    movement. A creature remains in its giant size for the duration, until it drops
+    to 0 hit points, or until you use an action to dismiss the effect on it. The
+    DM might allow you to choose different targets. For example, if you transform
+    a bee, its giant version might have the same statistics as a giant wasp.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

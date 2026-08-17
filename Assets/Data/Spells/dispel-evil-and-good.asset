@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: dispel-evil-and-good
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: dispel-evil-and-good
+  displayName: Dispel Evil and Good
+  level: 5
+  school: Abjuration
+  castingTime: 1 action
+  range: Self
+  duration: Up to 1 minute
+  components: V, S, M
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Cleric, Paladin
+  description: 'Shimmering energy surrounds and protects you from fey, undead, and
+    creatures originating from beyond the Material Plane. For the duration, celestials,
+    elementals, fey, fiends, and undead have disadvantage on attack rolls against
+    you. You can end the spell early by using either of the following special functions.
+
+
+    **Break
+    Enchantment.** As your action, you touch a creature you can reach that is charmed,
+    frightened, or possessed by a celestial, an elemental, a fey, a fiend, or an
+    undead. The creature you touch is no longer charmed, frightened, or possessed
+    by such creatures.
+
+
+    **Dismissal.** As your action, make a melee spell attack
+    against a celestial, an elemental, a fey, a fiend, or an undead you can reach.
+    On a hit, you attempt to drive the creature back to its home plane. The creature
+    must succeed on a charisma saving throw or be sent back to its home plane (if
+    it isn''t there already). If they aren''t on their home plane, undead are sent
+    to the Shadowfell, and fey are sent to the Feywild.'
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

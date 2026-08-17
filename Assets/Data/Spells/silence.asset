@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: silence
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: silence
+  displayName: Silence
+  level: 2
+  school: Illusion
+  castingTime: 1 action
+  range: 120 feet
+  duration: Up to 10 minutes
+  components: V, S
+  requiresConcentration: 1
+  canBeCastAsRitual: 1
+  classes: Bard, Cleric, Druid, Ranger, Ritual Caster
+  description: For the duration, no sound can be created within or pass through a
+    20-foot-radius sphere centered on a point you choose within range. Any creature
+    or object entirely inside the sphere is immune to thunder damage, and creatures
+    are deafened while entirely inside it. Casting a spell that includes a verbal
+    component is impossible there.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af9aa4b80e8b48d4a9d33f82daf1072c, type: 3}
+  m_Name: condition_frightened
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SrdReferenceEntry
+  slug: frightened
+  displayName: Frightened
+  category: condition
+  body: '* A frightened creature has disadvantage on ability checks and attack rolls
+    while the source of its fear is within line of sight.
+
+    * The creature can''t
+    willingly move closer to the source of its fear.'

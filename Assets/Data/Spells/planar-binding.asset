@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: planar-binding
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: planar-binding
+  displayName: Planar Binding
+  level: 5
+  school: Abjuration
+  castingTime: 1 hour
+  range: 60 feet
+  duration: 24 hours
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Bard, Cleric, Druid, Wizard
+  description: With this spell, you attempt to bind a celestial, an elemental, a
+    fey, or a fiend to your service. The creature must be within range for the entire
+    casting of the spell. (Typically, the creature is first summoned into the center
+    of an inverted magic circle in order to keep it trapped while this spell is cast.)
+    At the completion of the casting, the target must make a charisma saving throw.
+    On a failed save, it is bound to serve you for the duration. If the creature
+    was summoned or created by another spell, that spell's duration is extended to
+    match the duration of this spell. A bound creature must follow your instructions
+    to the best of its ability. You might command the creature to accompany you on
+    an adventure, to guard a location, or to deliver a message. The creature obeys
+    the letter of your instructions, but if the creature is hostile to you, it strives
+    to twist your words to achieve its own objectives. If the creature carries out
+    your instructions completely before the spell ends, it travels to you to report
+    this fact if you are on the same plane of existence. If you are on a different
+    plane of existence, it returns to the place where you bound it and remains there
+    until the spell ends.
+  higherLevel: When you cast this spell using a spell slot of a higher level, the
+    duration increases to 10 days with a 6th-level slot, to 30 days with a 7th-level
+    slot, to 180 days with an 8th-level slot, and to a year and a day with a 9th-level
+    spell slot.
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

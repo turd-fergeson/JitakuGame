@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: levitate
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: levitate
+  displayName: Levitate
+  level: 2
+  school: Transmutation
+  castingTime: 1 action
+  range: 60 feet
+  duration: Up to 10 minutes
+  components: V, S, M
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Sorcerer, Wizard
+  description: One creature or object of your choice that you can see within range
+    rises vertically, up to 20 feet, and remains suspended there for the duration.
+    The spell can levitate a target that weighs up to 500 pounds. An unwilling creature
+    that succeeds on a constitution saving throw is unaffected. The target can move
+    only by pushing or pulling against a fixed object or surface within reach (such
+    as a wall or a ceiling), which allows it to move as if it were climbing. You
+    can change the target's altitude by up to 20 feet in either direction on your
+    turn. If you are the target, you can move up or down as part of your move. Otherwise,
+    you can use your action to move the target, which must remain within the spell's
+    range. When the spell ends, the target floats gently to the ground if it is still
+    aloft.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

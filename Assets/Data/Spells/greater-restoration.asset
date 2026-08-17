@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: greater-restoration
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: greater-restoration
+  displayName: Greater Restoration
+  level: 5
+  school: Abjuration
+  castingTime: 1 action
+  range: Touch
+  duration: Instantaneous
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Bard, Cleric, Druid
+  description: "You imbue a creature you touch with positive energy to undo a debilitating
+    effect. You can reduce the target's exhaustion level by one, or end one of the
+    following effects on the target: \n- One effect that charmed or petrified the
+    target \n- One curse, including the target's attunement to a cursed magic item
+    \n- Any reduction to one of the target's ability scores \n- One effect reducing
+    the target's hit point maximum"
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: insect-plague
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: insect-plague
+  displayName: Insect Plague
+  level: 5
+  school: Conjuration
+  castingTime: 1 action
+  range: 300 feet
+  duration: Up to 10 minutes
+  components: V, S, M
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Cleric, Druid, Sorcerer
+  description: Swarming, biting locusts fill a 20-foot-radius sphere centered on
+    a point you choose within range. The sphere spreads around corners. The sphere
+    remains for the duration, and its area is lightly obscured. The sphere's area
+    is difficult terrain. When the area appears, each creature in it must make a
+    constitution saving throw. A creature takes 4d10 piercing damage on a failed
+    save, or half as much damage on a successful one. A creature must also make this
+    saving throw when it enters the spell's area for the first time on a turn or
+    ends its turn there.
+  higherLevel: When you cast this spell using a spell slot of 6th level or higher,
+    the damage increases by 1d10 for each slot level above 5th.
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

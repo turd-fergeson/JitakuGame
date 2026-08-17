@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: magic-circle
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: magic-circle
+  displayName: Magic Circle
+  level: 3
+  school: Abjuration
+  castingTime: 1 minute
+  range: 10 feet
+  duration: 1 hour
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Cleric, Paladin, Warlock, Wizard
+  description: "You create a 10-\xAD--foot-\xAD--radius, 20-\xAD--foot-\xAD--tall
+    cylinder of magical energy centered on a point on the ground that you can see
+    within range. Glowing runes appear wherever the cylinder intersects with the
+    floor or other surface. Choose one or more of the following types of creatures:
+    celestials, elementals, fey, fiends, or undead. The circle affects a creature
+    of the chosen type in the following ways: \n- The creature can't willingly enter
+    the cylinder by nonmagical means. If the creature tries to use teleportation
+    or interplanar travel to do so, it must first succeed on a charisma saving throw.
+    \n- The creature has disadvantage on attack rolls against targets within the
+    cylinder. \n- Targets within the cylinder can't be charmed, frightened, or possessed
+    by the creature.\nWhen you cast this spell, you can elect to cause its magic
+    to operate in the reverse direction, preventing a creature of the specified type
+    from leaving the cylinder and protecting targets outside it."
+  higherLevel: When you cast this spell using a spell slot of 4th level or higher,
+    the duration increases by 1 hour for each slot level above 3rd.
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

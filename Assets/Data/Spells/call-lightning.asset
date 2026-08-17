@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: call-lightning
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: call-lightning
+  displayName: Call Lightning
+  level: 3
+  school: Conjuration
+  castingTime: 1 action
+  range: 120 feet
+  duration: Up to 10 minutes
+  components: V, S
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Cleric, Druid
+  description: A storm cloud appears in the shape of a cylinder that is 10 feet tall
+    with a 60-foot radius, centered on a point you can see 100 feet directly above
+    you. The spell fails if you can't see a point in the air where the storm cloud
+    could appear (for example, if you are in a room that can't accommodate the cloud).
+    When you cast the spell, choose a point you can see within range. A bolt of lightning
+    flashes down from the cloud to that point. Each creature within 5 feet of that
+    point must make a dexterity saving throw. A creature takes 3d10 lightning damage
+    on a failed save, or half as much damage on a successful one. On each of your
+    turns until the spell ends, you can use your action to call down lightning in
+    this way again, targeting the same point or a different one. If you are outdoors
+    in stormy conditions when you cast this spell, the spell gives you control over
+    the existing storm instead of creating a new one. Under such conditions, the
+    spell's damage increases by 1d10.
+  higherLevel: When you cast this spell using a spell slot of 4th or higher level,
+    the damage increases by 1d10 for each slot level above 3rd.
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

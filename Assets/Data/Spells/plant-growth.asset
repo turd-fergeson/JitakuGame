@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: plant-growth
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: plant-growth
+  displayName: Plant Growth
+  level: 3
+  school: Transmutation
+  castingTime: 1 action
+  range: 150 feet
+  duration: Instantaneous
+  components: V, S
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Bard, Cleric, Druid, Paladin, Ranger, Warlock
+  description: This spell channels vitality into plants within a specific area. There
+    are two possible uses for the spell, granting either immediate or long-term benefits.
+    If you cast this spell using 1 action, choose a point within range. All normal
+    plants in a 100-foot radius centered on that point become thick and overgrown.
+    A creature moving through the area must spend 4 feet of movement for every 1
+    foot it moves. You can exclude one or more areas of any size within the spell's
+    area from being affected. If you cast this spell over 8 hours, you enrich the
+    land. All plants in a half-mile radius centered on a point within range become
+    enriched for 1 year. The plants yield twice the normal amount of food when harvested.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

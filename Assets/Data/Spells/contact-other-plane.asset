@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: contact-other-plane
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: contact-other-plane
+  displayName: Contact Other Plane
+  level: 5
+  school: Divination
+  castingTime: 1 minute
+  range: Self
+  duration: 1 minute
+  components: V
+  requiresConcentration: 0
+  canBeCastAsRitual: 1
+  classes: Ritual Caster, Warlock, Wizard
+  description: You mentally contact a demigod, the spirit of a long-dead sage, or
+    some other mysterious entity from another plane. Contacting this extraplanar
+    intelligence can strain or even break your mind. When you cast this spell, make
+    a DC 15 intelligence saving throw. On a failure, you take 6d6 psychic damage
+    and are insane until you finish a long rest. While insane, you can't take actions,
+    can't understand what other creatures say, can't read, and speak only in gibberish.
+    A greater restoration spell cast on you ends this effect. On a successful save,
+    you can ask the entity up to five questions. You must ask your questions before
+    the spell ends. The DM answers each question with one word, such as "yes," "no,"
+    "maybe," "never," "irrelevant," or "unclear" (if the entity doesn't know the
+    answer to the question). If a one-word answer would be misleading, the DM might
+    instead offer a short phrase as an answer.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

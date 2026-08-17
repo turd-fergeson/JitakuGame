@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: locate-object
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: locate-object
+  displayName: Locate Object
+  level: 2
+  school: Divination
+  castingTime: 1 action
+  range: Self
+  duration: Up to 10 minutes
+  components: V, S, M
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Bard, Cleric, Druid, Paladin, Ranger, Wizard
+  description: Describe or name an object that is familiar to you. You sense the
+    direction to the object's location, as long as that object is within 1,000 feet
+    of you. If the object is in motion, you know the direction of its movement. The
+    spell can locate a specific object known to you, as long as you have seen it
+    up close-within 30 feet-at least once. Alternatively, the spell can locate the
+    nearest object of a particular kind, such as a certain kind of apparel, jewelry,
+    furniture, tool, or weapon. This spell can't locate an object if any thickness
+    of lead, even a thin sheet, blocks a direct path between you and the object.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

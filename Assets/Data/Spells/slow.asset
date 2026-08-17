@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: slow
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: slow
+  displayName: Slow
+  level: 3
+  school: Transmutation
+  castingTime: 1 action
+  range: 120 feet
+  duration: Up to 1 minute
+  components: V, S, M
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Druid, Sorcerer, Wizard
+  description: You alter time around up to six creatures of your choice in a 40-foot
+    cube within range. Each target must succeed on a wisdom saving throw or be affected
+    by this spell for the duration. An affected target's speed is halved, it takes
+    a -2 penalty to AC and dexterity saving throws, and it can't use reactions. On
+    its turn, it can use either an action or a bonus action, not both. Regardless
+    of the creature's abilities or magic items, it can't make more than one melee
+    or ranged attack during its turn. If the creature attempts to cast a spell with
+    a casting time of 1 action, roll a d20. On an 11 or higher, the spell doesn't
+    take effect until the creature's next turn, and the creature must use its action
+    on that turn to complete the spell. If it can't, the spell is wasted. A creature
+    affected by this spell makes another wisdom saving throw at the end of its turn.
+    On a successful save, the effect ends for it.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

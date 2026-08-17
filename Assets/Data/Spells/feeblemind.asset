@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: feeblemind
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: feeblemind
+  displayName: Feeblemind
+  level: 8
+  school: Enchantment
+  castingTime: 1 action
+  range: 150 feet
+  duration: Instantaneous
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Bard, Druid, Warlock, Wizard
+  description: You blast the mind of a creature that you can see within range, attempting
+    to shatter its intellect and personality. The target takes 4d6 psychic damage
+    and must make an intelligence saving throw. On a failed save, the creature's
+    Intelligence and Charisma scores become 1. The creature can't cast spells, activate
+    magic items, understand language, or communicate in any intelligible way. The
+    creature can, however, identify its friends, follow them, and even protect them.
+    At the end of every 30 days, the creature can repeat its saving throw against
+    this spell. If it succeeds on its saving throw, the spell ends. The spell can
+    also be ended by greater restoration, heal, or wish.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

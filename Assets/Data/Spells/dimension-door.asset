@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: dimension-door
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: dimension-door
+  displayName: Dimension Door
+  level: 4
+  school: Conjuration
+  castingTime: 1 action
+  range: 500 feet
+  duration: Instantaneous
+  components: V
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Bard, Cleric, Paladin, Sorcerer, Warlock, Wizard
+  description: You teleport yourself from your current location to any other spot
+    within range. You arrive at exactly the spot desired. It can be a place you can
+    see, one you can visualize, or one you can describe by stating distance and direction,
+    such as "200 feet straight downward" or "upward to the northwest at a 45-degree
+    angle, 300 feet." You can bring along objects as long as their weight doesn't
+    exceed what you can carry. You can also bring one willing creature of your size
+    or smaller who is carrying gear up to its carrying capacity. The creature must
+    be within 5 feet of you when you cast this spell. If you would arrive in a place
+    already occupied by an object or a creature, you and any creature traveling with
+    you each take 4d6 force damage, and the spell fails to teleport you.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

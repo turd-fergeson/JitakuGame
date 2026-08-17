@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: disintegrate
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: disintegrate
+  displayName: Disintegrate
+  level: 6
+  school: Transmutation
+  castingTime: 1 action
+  range: 60 feet
+  duration: Instantaneous
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Sorcerer, Wizard
+  description: A thin green ray springs from your pointing finger to a target that
+    you can see within range. The target can be a creature, an object, or a creation
+    of magical force, such as the wall created by wall of force. A creature targeted
+    by this spell must make a dexterity saving throw. On a failed save, the target
+    takes 10d6 + 40 force damage. If this damage reduces the target to 0 hit points,
+    it is disintegrated. A disintegrated creature and everything it is wearing and
+    carrying, except magic items, are reduced to a pile of fine gray dust. The creature
+    can be restored to life only by means of a true resurrection or a wish spell.
+    This spell automatically disintegrates a Large or smaller nonmagical object or
+    a creation of magical force. If the target is a Huge or larger object or creation
+    of force, this spell disintegrates a 10-foot-cube portion of it. A magic item
+    is unaffected by this spell.
+  higherLevel: When you cast this spell using a spell slot of 7th level or higher,
+    the damage increases by 3d6 for each slot level above 6th.
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

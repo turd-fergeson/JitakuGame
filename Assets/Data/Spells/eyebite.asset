@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: eyebite
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: eyebite
+  displayName: Eyebite
+  level: 6
+  school: Necromancy
+  castingTime: 1 action
+  range: Self
+  duration: Up to 1 minute
+  components: V, S
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Bard, Sorcerer, Warlock, Wizard
+  description: "For the spell's duration, your eyes become an inky void imbued with
+    dread power. One creature of your choice within 60 feet of you that you can see
+    must succeed on a wisdom saving throw or be affected by one of the following
+    effects of your choice for the duration. On each of your turns until the spell
+    ends, you can use your action to target another creature but can't target a creature
+    again if it has succeeded on a saving throw against this casting of eyebite.\n\n**Asleep.**
+    The target falls unconscious. It wakes up if it takes any damage or if another
+    creature uses its action to shake the sleeper awake.\n\n**Panicked.** The target
+    is frightened of you. On each of its turns, the frightened creature must take
+    the Dash action and move away from you by the safest and shortest available route,
+    unless there is nowhere to move. If the target moves to a place at least 60 feet
+    away from you where it can no longer see you, this effect ends\n\n **Sickened.**
+    The target has disadvantage on attack rolls and ability checks. At the end of
+    each of its turns, it can make another wisdom saving throw. If it succeeds, the
+    effect ends."
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

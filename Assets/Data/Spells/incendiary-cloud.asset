@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: incendiary-cloud
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: incendiary-cloud
+  displayName: Incendiary Cloud
+  level: 8
+  school: Conjuration
+  castingTime: 1 action
+  range: 150 feet
+  duration: Up to 1 minute
+  components: V, S
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Sorcerer, Wizard
+  description: A swirling cloud of smoke shot through with white-hot embers appears
+    in a 20-foot-radius sphere centered on a point within range. The cloud spreads
+    around corners and is heavily obscured. It lasts for the duration or until a
+    wind of moderate or greater speed (at least 10 miles per hour) disperses it.
+    When the cloud appears, each creature in it must make a dexterity saving throw.
+    A creature takes 10d8 fire damage on a failed save, or half as much damage on
+    a successful one. A creature must also make this saving throw when it enters
+    the spell's area for the first time on a turn or ends its turn there. The cloud
+    moves 10 feet directly away from you in a direction that you choose at the start
+    of each of your turns.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

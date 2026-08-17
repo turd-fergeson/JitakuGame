@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: beacon-of-hope
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: beacon-of-hope
+  displayName: Beacon of Hope
+  level: 3
+  school: Abjuration
+  castingTime: 1 action
+  range: 30 feet
+  duration: Up to 1 minute
+  components: V, S
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Cleric, Paladin
+  description: This spell bestows hope and vitality. Choose any number of creatures
+    within range. For the duration, each target has advantage on wisdom saving throws
+    and death saving throws, and regains the maximum number of hit points possible
+    from any healing.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

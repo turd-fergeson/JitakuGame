@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: vicious-mockery
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: vicious-mockery
+  displayName: Vicious Mockery
+  level: 0
+  school: Enchantment
+  castingTime: 1 action
+  range: 60 feet
+  duration: Instantaneous
+  components: V
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Bard
+  description: You unleash a string of insults laced with subtle enchantments at
+    a creature you can see within range. If the target can hear you (though it need
+    not understand you), it must succeed on a Wisdom saving throw or take 1d4 psychic
+    damage and have disadvantage on the next attack roll it makes before the end
+    of its next turn.
+  higherLevel: This spell's damage increases by 1d4 when you reach 5th level (2d4),
+    11th level (3d4), and 17th level (4d4).
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

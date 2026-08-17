@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: detect-poison-and-disease
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: detect-poison-and-disease
+  displayName: Detect Poison and Disease
+  level: 1
+  school: Divination
+  castingTime: 1 action
+  range: Self
+  duration: Up to 10 minutes
+  components: V, S, M
+  requiresConcentration: 1
+  canBeCastAsRitual: 1
+  classes: Cleric, Druid, Paladin, Ranger, Ritual Caster
+  description: For the duration, you can sense the presence and location of poisons,
+    poisonous creatures, and diseases within 30 feet of you. You also identify the
+    kind of poison, poisonous creature, or disease in each case. The spell can penetrate
+    most barriers, but it is blocked by 1 foot of stone, 1 inch of common metal,
+    a thin sheet of lead, or 3 feet of wood or dirt.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

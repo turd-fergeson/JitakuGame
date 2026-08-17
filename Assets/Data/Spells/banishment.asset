@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: banishment
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: banishment
+  displayName: Banishment
+  level: 4
+  school: Abjuration
+  castingTime: 1 action
+  range: 60 feet
+  duration: Up to 1 minute
+  components: V, S, M
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Cleric, Paladin, Sorcerer, Warlock, Wizard
+  description: You attempt to send one creature that you can see within range to
+    another plane of existence. The target must succeed on a charisma saving throw
+    or be banished. If the target is native to the plane of existence you're on,
+    you banish the target to a harmless demiplane. While there, the target is incapacitated.
+    The target remains there until the spell ends, at which point the target reappears
+    in the space it left or in the nearest unoccupied space if that space is occupied.
+    If the target is native to a different plane of existence than the one you're
+    on, the target is banished with a faint popping noise, returning to its home
+    plane. If the spell ends before 1 minute has passed, the target reappears in
+    the space it left or in the nearest unoccupied space if that space is occupied.
+    Otherwise, the target doesn't return.
+  higherLevel: When you cast this spell using a spell slot of 5th level or higher,
+    you can target one additional creature for each slot level above 4th.
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

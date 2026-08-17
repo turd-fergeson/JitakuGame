@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: speak-with-plants
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: speak-with-plants
+  displayName: Speak with Plants
+  level: 3
+  school: Transmutation
+  castingTime: 1 action
+  range: Self
+  duration: 10 minutes
+  components: V, S
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Bard, Druid, Ranger
+  description: You imbue plants within 30 feet of you with limited sentience and
+    animation, giving them the ability to communicate with you and follow your simple
+    commands. You can question plants about events in the spell's area within the
+    past day, gaining information about creatures that have passed, weather, and
+    other circumstances. You can also turn difficult terrain caused by plant growth
+    (such as thickets and undergrowth) into ordinary terrain that lasts for the duration.
+    Or you can turn ordinary terrain where plants are present into difficult terrain
+    that lasts for the duration, causing vines and branches to hinder pursuers, for
+    example. Plants might be able to perform other tasks on your behalf, at the DM's
+    discretion. The spell doesn't enable plants to uproot themselves and move about,
+    but they can freely move branches, tendrils, and stalks. If a plant creature
+    is in the area, you can communicate with it as if you shared a common language,
+    but you gain no magical ability to influence it. This spell can cause the plants
+    created by the entangle spell to release a restrained creature.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

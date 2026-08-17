@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: mirror-image
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: mirror-image
+  displayName: Mirror Image
+  level: 2
+  school: Illusion
+  castingTime: 1 action
+  range: Self
+  duration: 1 minute
+  components: V, S
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Cleric, Druid, Sorcerer, Warlock, Wizard
+  description: Three illusionary duplicates of yourself appear in your space. Until
+    the end of the spell, duplicates move with you and imitate your actions, swapping
+    their position so that it is impossible to determine which image is real. You
+    can use your action to dispel the illusory duplicates. Whenever a creature is
+    targeting you with an attack during the duration of the spell, roll 1d20 to determine
+    if the attack does not target rather one of your duplicates. If you have three
+    duplicates, you need 6 or more on your throw to lead the target of the attack
+    to a duplicate. With two duplicates, you need 8 or more. With one duplicate,
+    you need 11 or more. The CA of a duplicate is 10 + your Dexterity modifier. If
+    an attack hits a duplicate, it is destroyed. A duplicate may be destroyed not
+    just an attack on key. It ignores other damage and effects. The spell ends if
+    the three duplicates are destroyed. A creature is unaffected by this fate if
+    she can not see if it relies on a different meaning as vision, such as blind
+    vision, or if it can perceive illusions as false, as with clear vision.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

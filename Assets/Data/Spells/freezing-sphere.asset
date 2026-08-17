@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: freezing-sphere
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: freezing-sphere
+  displayName: Freezing Sphere
+  level: 6
+  school: Evocation
+  castingTime: 1 action
+  range: 300 feet
+  duration: Instantaneous
+  components: V, S, M
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Wizard
+  description: A frigid globe of cold energy streaks from your fingertips to a point
+    of your choice within range, where it explodes in a 60-foot-radius sphere. Each
+    creature within the area must make a constitution saving throw. On a failed save,
+    a creature takes 10d6 cold damage. On a successful save, it takes half as much
+    damage. If the globe strikes a body of water or a liquid that is principally
+    water (not including water-based creatures), it freezes the liquid to a depth
+    of 6 inches over an area 30 feet square. This ice lasts for 1 minute. Creatures
+    that were swimming on the surface of frozen water are trapped in the ice. A trapped
+    creature can use an action to make a Strength check against your spell save DC
+    to break free. You can refrain from firing the globe after completing the spell,
+    if you wish. A small globe about the size of a sling stone, cool to the touch,
+    appears in your hand. At any time, you or a creature you give the globe to can
+    throw the globe (to a range of 40 feet) or hurl it with a sling (to the sling's
+    normal range). It shatters on impact, with the same effect as the normal casting
+    of the spell. You can also set the globe down without shattering it. After 1
+    minute, if the globe hasn't already shattered, it explodes.
+  higherLevel: When you cast this spell using a spell slot of 7th level or higher,
+    the damage increases by 1d6 for each slot level above 6th.
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

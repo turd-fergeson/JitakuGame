@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: fire-storm
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: fire-storm
+  displayName: Fire Storm
+  level: 7
+  school: Evocation
+  castingTime: 1 action
+  range: 150 feet
+  duration: Instantaneous
+  components: V, S
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Cleric, Druid, Sorcerer
+  description: A storm made up of sheets of roaring flame appears in a location you
+    choose within range. The area of the storm consists of up to ten 10-foot cubes,
+    which you can arrange as you wish. Each cube must have at least one face adjacent
+    to the face of another cube. Each creature in the area must make a dexterity
+    saving throw. It takes 7d10 fire damage on a failed save, or half as much damage
+    on a successful one. The fire damages objects in the area and ignites flammable
+    objects that aren't being worn or carried. If you choose, plant life in the area
+    is unaffected by this spell.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

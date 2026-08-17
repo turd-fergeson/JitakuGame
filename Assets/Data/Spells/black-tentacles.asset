@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: black-tentacles
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: black-tentacles
+  displayName: Black Tentacles
+  level: 4
+  school: Conjuration
+  castingTime: 1 action
+  range: 90 feet
+  duration: Up to 1 minute
+  components: V, S, M
+  requiresConcentration: 1
+  canBeCastAsRitual: 0
+  classes: Warlock, Wizard
+  description: Squirming, ebony tentacles fill a 20-foot square on ground that you
+    can see within range. For the duration, these tentacles turn the ground in the
+    area into difficult terrain. When a creature enters the affected area for the
+    first time on a turn or starts its turn there, the creature must succeed on a
+    Dexterity saving throw or take 3d6 bludgeoning damage and be restrained by the
+    tentacles until the spell ends. A creature that starts its turn in the area and
+    is already restrained by the tentacles takes 3d6 bludgeoning damage. A creature
+    restrained by the tentacles can use its action to make a Strength or Dexterity
+    check (its choice) against your spell save DC. On a success, it frees itself.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

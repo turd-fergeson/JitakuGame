@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: speak-with-animals
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: speak-with-animals
+  displayName: Speak with Animals
+  level: 1
+  school: Divination
+  castingTime: 1 action
+  range: Self
+  duration: 10 minutes
+  components: V, S
+  requiresConcentration: 0
+  canBeCastAsRitual: 1
+  classes: Bard, Cleric, Druid, Paladin, Ranger, Ritual Caster
+  description: You gain the ability to comprehend and verbally communicate with beasts
+    for the duration. The knowledge and awareness of many beasts is limited by their
+    intelligence, but at a minimum, beasts can give you information about nearby
+    locations and monsters, including whatever they can perceive or have perceived
+    within the past day. You might be able to persuade a beast to perform a small
+    favor for you, at the DM's discretion.
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

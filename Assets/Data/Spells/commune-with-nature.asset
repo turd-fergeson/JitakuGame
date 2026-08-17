@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: commune-with-nature
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: commune-with-nature
+  displayName: Commune with Nature
+  level: 5
+  school: Divination
+  castingTime: 1 minute
+  range: Self
+  duration: Instantaneous
+  components: V, S
+  requiresConcentration: 0
+  canBeCastAsRitual: 1
+  classes: Druid, Paladin, Ranger, Ritual Caster
+  description: "You briefly become one with nature and gain knowledge of the surrounding
+    territory. In the outdoors, the spell gives you knowledge of the land within
+    3 miles of you. In caves and other natural underground settings, the radius is
+    limited to 300 feet. The spell doesn't function where nature has been replaced
+    by construction, such as in dungeons and towns. You instantly gain knowledge
+    of up to three facts of your choice about any of the following subjects as they
+    relate to the area: \n- terrain and bodies of water \n- prevalent plants, minerals,
+    animals, or peoples \n- powerful celestials, fey, fiends, elementals, or undead
+    \n- influence from other planes of existence \n- buildings For example, you could
+    determine the location of powerful undead in the area, the location of major
+    sources of safe drinking water, and the location of any nearby towns."
+  higherLevel: 
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60

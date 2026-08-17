@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d12148f975ff7744dbad2774e5813f8c, type: 3}
+  m_Name: command
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.SpellAsset
+  slug: command
+  displayName: Command
+  level: 1
+  school: Enchantment
+  castingTime: 1 action
+  range: 60 feet
+  duration: 1 round
+  components: V
+  requiresConcentration: 0
+  canBeCastAsRitual: 0
+  classes: Cleric, Paladin, Warlock
+  description: "You speak a one-word command to a creature you can see within range.
+    The target must succeed on a wisdom saving throw or follow the command on its
+    next turn. The spell has no effect if the target is undead, if it doesn't understand
+    your language, or if your command is directly harmful to it. Some typical commands
+    and their effects follow. You might issue a command other than one described
+    here. If you do so, the DM determines how the target behaves. If the target can't
+    follow your command, the spell ends\n\n **Approach.** The target moves toward
+    you by the shortest and most direct route, ending its turn if it moves within
+    5 feet of you.\n\n**Drop** The target drops whatever it is holding and then ends
+    its turn.\n\n**Flee.** The target spends its turn moving away from you by the
+    fastest available means.\n\n**Grovel.** The target falls prone and then ends
+    its turn.\n\n**Halt.** The target doesn't move and takes no actions. A flying
+    creature stays aloft, provided that it is able to do so. If it must move to stay
+    aloft, it flies the minimum distance needed to remain in the air."
+  higherLevel: When you cast this spell using a spell slot of 2nd level or higher,
+    you can affect one additional creature for each slot level above 1st. The creatures
+    must be within 30 feet of each other when you target them.
+  needsGameplayMapping: 1
+  resolution: 3
+  saveAbility: 1
+  castingAbility: 4
+  effectExpression: 
+  halfDamageOnSuccessfulSave: 0
+  addCastingModifierToEffect: 0
+  rangeFeet: 60
