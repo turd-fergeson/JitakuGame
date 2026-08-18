@@ -39,6 +39,12 @@ namespace Jitaku.Game.Exploration
                 return;
             }
 
+            if (Jitaku.Game.Dialogue.DialogueBridge.Instance != null
+                && Jitaku.Game.Dialogue.DialogueBridge.Instance.IsConversationActive)
+            {
+                return;
+            }
+
             if (PointerInput.TryGetClick(out var screenPosition))
             {
                 HandleClick(screenPosition);
@@ -50,23 +56,55 @@ namespace Jitaku.Game.Exploration
         private void HandleClick(Vector3 screenPosition)
         {
             var ray = isometricCamera.ScreenPointToRay(screenPosition);
+            var hits = Physics.RaycastAll(ray, maxRayDistance, walkableMask, QueryTriggerInteraction.Collide);
 
-            if (interactableMask.value != 0
-                && Physics.Raycast(ray, out var interactableHit, maxRayDistance, interactableMask))
+            InteractionHotspot closestHotspot = null;
+            var closestHotspotDistance = float.MaxValue;
+            var foundGround = false;
+            var groundPoint = Vector3.zero;
+            var groundDistance = float.MaxValue;
+
+            foreach (var hit in hits)
             {
-                var hotspot = interactableHit.collider.GetComponentInParent<InteractionHotspot>();
+                var hotspot = hit.collider.GetComponentInParent<InteractionHotspot>();
                 if (hotspot != null)
                 {
-                    ApproachHotspot(hotspot);
-                    return;
+                    if (hit.distance < closestHotspotDistance)
+                    {
+                        closestHotspot = hotspot;
+                        closestHotspotDistance = hit.distance;
+                    }
+
+                    continue;
+                }
+
+                if (hit.distance < groundDistance)
+                {
+                    foundGround = true;
+                    groundDistance = hit.distance;
+                    groundPoint = hit.point;
                 }
             }
 
-            if (Physics.Raycast(ray, out var groundHit, maxRayDistance, walkableMask))
+            if (closestHotspot != null)
             {
-                _pendingHotspot = null;
-                MoveTo(groundHit.point);
+                ApproachHotspot(closestHotspot);
+                return;
             }
+
+            if (!foundGround)
+            {
+                return;
+            }
+
+            _pendingHotspot = null;
+            MoveTo(groundPoint);
+        }
+
+        private bool IsWithinRange(InteractionHotspot hotspot)
+        {
+            var distance = Vector3.Distance(transform.position, hotspot.transform.position);
+            return distance <= Mathf.Max(hotspot.InteractionRadius, _agent.stoppingDistance + 0.1f);
         }
 
         private void ApproachHotspot(InteractionHotspot hotspot)
@@ -102,12 +140,6 @@ namespace Jitaku.Game.Exploration
 
             _agent.ResetPath();
             hotspot.Interact(transform);
-        }
-
-        private bool IsWithinRange(InteractionHotspot hotspot)
-        {
-            var distance = Vector3.Distance(transform.position, hotspot.transform.position);
-            return distance <= Mathf.Max(hotspot.InteractionRadius, _agent.stoppingDistance + 0.1f);
         }
 
         private void MoveTo(Vector3 worldPoint)

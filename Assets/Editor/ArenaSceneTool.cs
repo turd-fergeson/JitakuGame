@@ -131,7 +131,9 @@ namespace Jitaku.Editor
             serialized.ApplyModifiedPropertiesWithoutUndo();
             AssetDatabase.SaveAssets();
 
-            return definition;
+            // Reload from disk. Assigning the in-memory instance created in this method can
+            // serialise as None once the scene is saved.
+            return AssetDatabase.LoadAssetAtPath<CombatArenaDefinition>(path);
         }
 
         private void WriteSpawnCells(SerializedProperty list, int count, int row)

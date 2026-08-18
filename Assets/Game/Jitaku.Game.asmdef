@@ -2,7 +2,9 @@
     "name": "Jitaku.Game",
     "rootNamespace": "Jitaku.Game",
     "references": [
-        "Jitaku.Rules"
+        "Jitaku.Rules",
+        "DialogueSystem",
+        "UnityEngine.UI"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

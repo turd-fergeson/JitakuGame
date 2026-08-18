@@ -41,7 +41,7 @@ namespace Jitaku.Game.Data
 
         [Header("Art")]
         [Tooltip("Painted isometric backdrop, if this location is 2D art rather than a blockout.")]
-        [SerializeField] private Sprite backgroundArt;
+        [SerializeField] private Texture2D backgroundArt;
 
         [Tooltip("3D blockout or set dressing prefab, if this location is built in ProBuilder.")]
         [SerializeField] private GameObject blockoutPrefab;
@@ -65,7 +65,7 @@ namespace Jitaku.Game.Data
         public string LocationId => string.IsNullOrWhiteSpace(locationId) ? name : locationId;
         public string DisplayName => displayName;
         public string SceneName => sceneName;
-        public Sprite BackgroundArt => backgroundArt;
+        public Texture2D BackgroundArt => backgroundArt;
         public GameObject BlockoutPrefab => blockoutPrefab;
         public Vector3 CameraPosition => cameraPosition;
         public Quaternion CameraRotation => Quaternion.Euler(cameraEuler);

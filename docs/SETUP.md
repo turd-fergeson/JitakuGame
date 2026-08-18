@@ -78,6 +78,7 @@ rather commit to the Input System, that one file is the only thing to replace.
 2. Create a project and set up templates and variable namespaces as described in
    [design/articy-pipeline.md](design/articy-pipeline.md).
 3. Export XML into `Assets/Articy/`.
+4. Follow the full watchman walkthrough in [design/dialogue-workflow.md](design/dialogue-workflow.md).
 
 The free tier allows 700 objects, counting flow elements, dialogue nodes, dialogue
 fragments, entities, assets, and locations. Commercial use is permitted on free. Keep the

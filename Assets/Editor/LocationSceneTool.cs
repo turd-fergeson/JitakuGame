@@ -34,6 +34,37 @@ namespace Jitaku.Editor
         [MenuItem("Jitaku/Location Tool", priority = 10)]
         public static void Open() => GetWindow<LocationSceneTool>("Location Tool");
 
+        [MenuItem("Jitaku/Add Placeholder Body to Selected Hotspot", priority = 11)]
+        public static void AddPlaceholderBodyToSelection()
+        {
+            var hotspot = Selection.activeGameObject?.GetComponent<InteractionHotspot>();
+            if (hotspot == null)
+            {
+                EditorUtility.DisplayDialog(
+                    "No hotspot selected",
+                    "Select a Hotspot in the Hierarchy first (Hotspots > Hotspot_00), then run this again.",
+                    "OK");
+                return;
+            }
+
+            if (hotspot.transform.Find("Placeholder") != null)
+            {
+                EditorUtility.DisplayDialog(
+                    "Already has a body",
+                    $"{hotspot.name} already has a Placeholder child.",
+                    "OK");
+                return;
+            }
+
+            Undo.RegisterFullObjectHierarchyUndo(hotspot.gameObject, "Add hotspot placeholder");
+            AddPlaceholderBody(hotspot.transform);
+            EditorSceneManager.MarkSceneDirty(hotspot.gameObject.scene);
+        }
+
+        [MenuItem("Jitaku/Add Placeholder Body to Selected Hotspot", true)]
+        private static bool AddPlaceholderBodyToSelectionValidate() =>
+            Selection.activeGameObject != null;
+
         private void OnGUI()
         {
             EditorGUILayout.LabelField("New overworld location", EditorStyles.boldLabel);
@@ -130,7 +161,7 @@ namespace Jitaku.Editor
             serialized.ApplyModifiedPropertiesWithoutUndo();
 
             AssetDatabase.SaveAssets();
-            return definition;
+            return AssetDatabase.LoadAssetAtPath<LocationDefinition>(path);
         }
 
         private static Camera BuildCamera()
@@ -140,6 +171,7 @@ namespace Jitaku.Editor
             camera.orthographicSize = 8f;
             camera.transform.SetPositionAndRotation(new Vector3(10f, 10f, -10f), Quaternion.Euler(30f, -45f, 0f));
             camera.tag = "MainCamera";
+            camera.gameObject.AddComponent<AudioListener>();
 
             var light = new GameObject("Directional Light").AddComponent<Light>();
             light.type = LightType.Directional;
@@ -174,6 +206,8 @@ namespace Jitaku.Editor
             session.AddComponent<GameSession>();
             session.AddComponent<EncounterTransition>();
             session.AddComponent<DialogueBridge>();
+            session.AddComponent<StubDialogueRuntime>();
+            session.AddComponent<DialogueView>();
             session.AddComponent<RollReadout>();
 
             var voice = new GameObject("VoiceOver");
@@ -199,9 +233,26 @@ namespace Jitaku.Editor
             collider.radius = 0.75f;
             collider.isTrigger = true;
 
+            AddPlaceholderBody(hotspot.transform);
+
             hotspot.AddComponent<PersistentId>();
             var component = hotspot.AddComponent<InteractionHotspot>();
             AssignSerialized(component, "hotspotId", $"{_locationId}_hotspot_{index:00}");
+        }
+
+        private static void AddPlaceholderBody(Transform parent)
+        {
+            var body = GameObject.CreatePrimitive(PrimitiveType.Capsule);
+            body.name = "Placeholder";
+            body.transform.SetParent(parent, worldPositionStays: false);
+            body.transform.localPosition = new Vector3(0f, 1f, 0f);
+            body.transform.localScale = new Vector3(0.7f, 1f, 0.7f);
+
+            var bodyCollider = body.GetComponent<Collider>();
+            if (bodyCollider != null)
+            {
+                bodyCollider.isTrigger = true;
+            }
         }
 
         /// <summary>

@@ -10,6 +10,10 @@ Unity is the runtime, not an authoring tool.
 
 ## The round trip
 
+Step-by-step for the watchman conversation: **[dialogue-workflow.md](dialogue-workflow.md)**.
+
+Short version:
+
 1. articy main menu - **Export - XML**, with **Export XML Namespace** ticked.
 2. Export into `Assets/Articy/`. Commit the XML: it is generated input, and having it in
    history means an import can always be reproduced.

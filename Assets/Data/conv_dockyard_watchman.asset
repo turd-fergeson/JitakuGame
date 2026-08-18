@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d37004f3437a944408fa1c31ffd33ede, type: 3}
+  m_Name: conv_dockyard_watchman
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Dialogue.StubConversation
+  title: conv_dockyard_watchman
+  lines:
+  - speaker: Watchman
+    text: Dock's closed. Come back when the tide's in.
+    choices:
+    - prompt: I think you'll find it's open for me.
+      requiresSkillCheck: 1
+      skill: 13
+      difficultyClass: 12
+      replySpeaker: Watchman
+      successText: ...fine. Don't touch anything.
+      failureText: He doesn't move. You've misjudged him.
+      endsConversation: 1
+    - prompt: I'll come back later.
+      requiresSkillCheck: 0
+      skill: 11
+      difficultyClass: 12
+      replySpeaker: Watchman
+      successText: See that you do.
+      failureText: '"Uh..me go there?? I come go there now, yes?" '
+      endsConversation: 1

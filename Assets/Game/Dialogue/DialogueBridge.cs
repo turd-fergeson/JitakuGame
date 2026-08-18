@@ -18,6 +18,9 @@ namespace Jitaku.Game.Dialogue
         [SerializeField] private bool logChecksToConsole = true;
 
         private IDialogueRuntime _runtime;
+        private CheckOutcome _cachedCheck;
+        private string _cachedCheckKey;
+        private int _cachedCheckFrame = -1;
 
         public static DialogueBridge Instance { get; private set; }
 
@@ -38,6 +41,16 @@ namespace Jitaku.Game.Dialogue
 
             Instance = this;
             _runtime = ResolveRuntime();
+            if (GetComponent<Jitaku.Game.UI.DialogueView>() == null)
+            {
+                gameObject.AddComponent<Jitaku.Game.UI.DialogueView>();
+            }
+#if DIALOGUE_SYSTEM_PRESENT
+            if (GetComponent<DialogueSkillCheckUi>() == null)
+            {
+                gameObject.AddComponent<DialogueSkillCheckUi>();
+            }
+#endif
         }
 
         private void OnDestroy()
@@ -50,6 +63,13 @@ namespace Jitaku.Game.Dialogue
 
         private IDialogueRuntime ResolveRuntime()
         {
+#if DIALOGUE_SYSTEM_PRESENT
+            var dialogueSystem = GetComponent<DialogueSystemRuntime>();
+            if (dialogueSystem != null)
+            {
+                return dialogueSystem;
+            }
+#endif
             var existing = GetComponent<IDialogueRuntime>();
             if (existing != null)
             {
@@ -76,23 +96,42 @@ namespace Jitaku.Game.Dialogue
         /// </summary>
         public bool SkillCheck(string skillName, int difficultyClass, string characterName = null)
         {
+            var outcome = RollSkillCheck(skillName, difficultyClass, characterName);
+            return outcome != null && outcome.Success;
+        }
+
+        /// <summary>Same as SkillCheck, but returns the full outcome so the UI can show the math.</summary>
+        public CheckOutcome RollSkillCheck(string skillName, int difficultyClass, string characterName = null)
+        {
             if (!TryParseSkill(skillName, out var skill))
             {
-                return false;
+                return null;
+            }
+
+            // Articy true/false pins import as two Lua conditions that both call SkillCheck.
+            // Cache the same roll for the rest of this frame so the player is not rolled twice.
+            var cacheKey = skill + "|" + difficultyClass + "|" + (characterName ?? string.Empty);
+            if (_cachedCheck != null && _cachedCheckFrame == Time.frameCount && _cachedCheckKey == cacheKey)
+            {
+                return _cachedCheck;
             }
 
             var session = GameSession.Instance;
             if (session == null)
             {
                 Debug.LogError("[Jitaku] Skill check requested with no GameSession in the scene.");
-                return false;
+                return null;
             }
 
             var outcome = session.SkillCheck(skill, difficultyClass, characterName);
             if (outcome == null)
             {
-                return false;
+                return null;
             }
+
+            _cachedCheck = outcome;
+            _cachedCheckKey = cacheKey;
+            _cachedCheckFrame = Time.frameCount;
 
             if (logChecksToConsole)
             {
@@ -100,7 +139,7 @@ namespace Jitaku.Game.Dialogue
             }
 
             CheckResolved?.Invoke(outcome);
-            return outcome.Success;
+            return outcome;
         }
 
         /// <summary>Passive check: no roll, no dialogue interruption, just "do you notice".</summary>

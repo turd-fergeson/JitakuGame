@@ -9,12 +9,22 @@ Never record dialogue you are still designing.
 ## How playback works
 
 Dialogue System plays a clip automatically when its filename matches the line's
-**entrytag**, a stable generated id. That means voiceover scales without per-line wiring -
-drop correctly named files in and they play.
+**entrytag**. No per-line wiring. Drop a correctly named file in
+`Assets/Audio/VO/Resources/` and it plays.
 
-Set the entrytag format on the Dialogue Manager to **Title_ActorName_ID** and never change
-it. Changing the format renames every expected file and orphans every recording you already
-paid for.
+**Locked format:** ConversationTitle_EntryID
+
+Example: conversation `conv_dockyard_watchman`, entry 3 → `conv_dockyard_watchman_3.wav`
+
+Set this on the Dialogue Manager (**Camera & Cutscene Settings → Entrytag Format**). Never
+change it after you start recording — renaming the format orphans every clip.
+
+Spoken NPC lines use the default sequence `AudioWait(entrytag)`. Player menu choices have
+no Dialogue Text, so they have no clip. **Jitaku → Dialogue Workflow → List Expected VO
+Files** prints every filename the current database expects.
+
+Scratch TTS for the dockyard watchman is already in `Assets/Audio/VO/Resources/`. Replace
+those files in place when real recordings exist — same names, no code change.
 
 ## Order of work
 
@@ -27,13 +37,15 @@ paid for.
 4. **Budget the session** with articy's VO Report, which gives per-speaker word and line
    counts.
 5. **Record.** The players voice their own characters.
-6. **Edit and name.** `Assets/Audio/VO/<Actor>/<entrytag>.wav`, 48 kHz 24-bit mono.
+6. **Edit and name.** `Assets/Audio/VO/Resources/<entrytag>.wav`, 48 kHz 24-bit mono.
+   Use **List Expected VO Files** if you are unsure of the name.
 7. **Export the voiceover asset list** from Dialogue System to confirm every expected
    filename exists.
 
 ## Storage
 
-The slice can load from `Resources` through `ResourcesVoiceOverResolver`. Move to
+The slice loads from `Resources` (`Assets/Audio/VO/Resources/<entrytag>.wav`) through
+`ResourcesVoiceOverResolver` and Dialogue System's `AudioWait(entrytag)`. Move to
 Addressables before the script grows past a few hundred lines, because everything under a
 `Resources` folder is loaded into memory at startup.
 

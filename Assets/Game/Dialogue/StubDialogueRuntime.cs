@@ -1,5 +1,4 @@
 using System;
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,22 +8,23 @@ namespace Jitaku.Game.Dialogue
     /// A placeholder narrative runtime so exploration, checks, and encounters can be built
     /// and playtested before Dialogue System for Unity is installed.
     ///
-    /// It plays StubConversation assets and nothing else. Once articy and Dialogue System
-    /// are in place, delete the stub conversations and drop DialogueSystemRuntime onto the
-    /// same GameObject - no calling code changes.
+    /// It plays StubConversation assets and waits for the player to pick a reply. Once
+    /// articy and Dialogue System are in place, delete the stub conversations and drop
+    /// DialogueSystemRuntime onto the same GameObject - no calling code changes.
     /// </summary>
     public class StubDialogueRuntime : MonoBehaviour, IDialogueRuntime
     {
         [SerializeField] private List<StubConversation> conversations = new List<StubConversation>();
-        [SerializeField] private float secondsPerLine = 2.5f;
 
         private readonly Dictionary<string, string> _variables = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-        private Coroutine _playback;
+        private StubConversation _active;
+        private int _lineIndex;
+        private bool _waitingOnReplyAdvance;
+        private bool _endAfterAdvance;
 
-        public bool IsConversationActive => _playback != null;
+        public bool IsConversationActive => _active != null;
 
-        /// <summary>Raised per line so a UI panel can display it. Speaker first, then text.</summary>
-        public event Action<string, string> LineShown;
+        public event Action<DialogueBeat> BeatShown;
 
         public event Action ConversationEnded;
 
@@ -35,53 +35,158 @@ namespace Jitaku.Game.Dialogue
                 return;
             }
 
-            var conversation = conversations.Find(c =>
-                c != null && string.Equals(c.Title, conversationTitle, StringComparison.OrdinalIgnoreCase));
-
+            var conversation = FindConversation(conversationTitle);
             if (conversation == null)
             {
                 Debug.LogWarning(
                     $"[Jitaku] Stub runtime has no conversation titled '{conversationTitle}'. " +
-                    "Add a StubConversation asset, or install Dialogue System and import from articy.");
+                    "Add a StubConversation asset to this component's Conversations list.");
                 return;
             }
 
-            _playback = StartCoroutine(PlayRoutine(conversation));
+            if (conversation.Lines.Count == 0)
+            {
+                Debug.LogWarning($"[Jitaku] Conversation '{conversationTitle}' has no lines.");
+                return;
+            }
+
+            _active = conversation;
+            _lineIndex = 0;
+            _waitingOnReplyAdvance = false;
+            _endAfterAdvance = false;
+            ShowCurrentLine();
+        }
+
+        public void Choose(int choiceIndex)
+        {
+            if (!IsConversationActive || _waitingOnReplyAdvance)
+            {
+                return;
+            }
+
+            var line = _active.Lines[_lineIndex];
+            if (line.choices == null || choiceIndex < 0 || choiceIndex >= line.choices.Count)
+            {
+                return;
+            }
+
+            var choice = line.choices[choiceIndex];
+            var passed = true;
+            Jitaku.Rules.Core.CheckOutcome check = null;
+
+            if (choice.requiresSkillCheck && DialogueBridge.Instance != null)
+            {
+                check = DialogueBridge.Instance.RollSkillCheck(choice.skill.ToString(), choice.difficultyClass);
+                passed = check != null && check.Success;
+            }
+
+            var reply = passed || string.IsNullOrWhiteSpace(choice.failureText)
+                ? choice.successText
+                : choice.failureText;
+
+            var speaker = string.IsNullOrWhiteSpace(choice.replySpeaker) ? line.speaker : choice.replySpeaker;
+
+            _waitingOnReplyAdvance = true;
+            _endAfterAdvance = choice.endsConversation || _lineIndex >= _active.Lines.Count - 1;
+
+            BeatShown?.Invoke(new DialogueBeat
+            {
+                Speaker = speaker,
+                Text = string.IsNullOrWhiteSpace(reply) ? (passed ? "Success." : "Failure.") : reply,
+                Check = check,
+                ShowContinue = true
+            });
+        }
+
+        public void Advance()
+        {
+            if (!IsConversationActive)
+            {
+                return;
+            }
+
+            if (_waitingOnReplyAdvance)
+            {
+                _waitingOnReplyAdvance = false;
+                if (_endAfterAdvance)
+                {
+                    EndConversation();
+                    return;
+                }
+
+                _lineIndex++;
+                if (_lineIndex >= _active.Lines.Count)
+                {
+                    EndConversation();
+                    return;
+                }
+
+                ShowCurrentLine();
+                return;
+            }
+
+            var line = _active.Lines[_lineIndex];
+            if (line.choices != null && line.choices.Count > 0)
+            {
+                return;
+            }
+
+            _lineIndex++;
+            if (_lineIndex >= _active.Lines.Count)
+            {
+                EndConversation();
+                return;
+            }
+
+            ShowCurrentLine();
         }
 
         public void StopConversation()
         {
-            if (_playback != null)
+            if (!IsConversationActive)
             {
-                StopCoroutine(_playback);
-                _playback = null;
-                ConversationEnded?.Invoke();
+                return;
             }
+
+            EndConversation();
         }
 
-        private IEnumerator PlayRoutine(StubConversation conversation)
+        private void ShowCurrentLine()
         {
-            foreach (var line in conversation.Lines)
+            var line = _active.Lines[_lineIndex];
+            var hasChoices = line.choices != null && line.choices.Count > 0;
+
+            BeatShown?.Invoke(new DialogueBeat
             {
-                var passed = true;
+                Speaker = line.speaker,
+                Text = line.text,
+                Choices = hasChoices ? line.choices : Array.Empty<StubChoice>(),
+                ShowContinue = !hasChoices
+            });
+        }
 
-                if (line.requiresSkillCheck && DialogueBridge.Instance != null)
-                {
-                    passed = DialogueBridge.Instance.SkillCheck(line.skill.ToString(), line.difficultyClass);
-                }
+        private void EndConversation()
+        {
+            _active = null;
+            _waitingOnReplyAdvance = false;
+            _endAfterAdvance = false;
+            ConversationEnded?.Invoke();
+        }
 
-                var text = line.requiresSkillCheck && !passed && !string.IsNullOrWhiteSpace(line.failureText)
-                    ? line.failureText
-                    : line.text;
+        private StubConversation FindConversation(string conversationTitle)
+        {
+            return conversations.Find(c => Matches(c, conversationTitle));
+        }
 
-                Debug.Log($"[{line.speaker}] {text}");
-                LineShown?.Invoke(line.speaker, text);
-
-                yield return new WaitForSeconds(secondsPerLine);
+        private static bool Matches(StubConversation conversation, string conversationTitle)
+        {
+            if (conversation == null || string.IsNullOrWhiteSpace(conversationTitle))
+            {
+                return false;
             }
 
-            _playback = null;
-            ConversationEnded?.Invoke();
+            return string.Equals(conversation.Title, conversationTitle, StringComparison.OrdinalIgnoreCase)
+                || string.Equals(conversation.name, conversationTitle, StringComparison.OrdinalIgnoreCase);
         }
 
         public void SetVariable(string variableName, string value) => _variables[variableName] = value ?? string.Empty;

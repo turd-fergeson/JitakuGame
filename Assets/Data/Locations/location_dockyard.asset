@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77c1e80382a60844493c269c6e985fe0, type: 3}
+  m_Name: location_dockyard
+  m_EditorClassIdentifier: Jitaku.Game::Jitaku.Game.Data.LocationDefinition
+  locationId: location_dockyard
+  displayName: The Dockyard
+  sceneName: Location_dockyard
+  backgroundArt: {fileID: 2800000, guid: a4f8c2e19b3d47a0b6e5d8c1f0a2b394, type: 3}
+  blockoutPrefab: {fileID: 0}
+  cameraPosition: {x: 18.392965, y: 18.438255, z: -18.443466}
+  cameraEuler: {x: 35.32851, y: 315.17188, z: -0.000008371869}
+  orthographicSize: 7.2962
+  ambientLoop: {fileID: 0}
+  ambientVolume: 0.5
+  playerSpawn: {x: 0, y: 0, z: 0}
+  hotspots: []
+  possibleEncounters: []

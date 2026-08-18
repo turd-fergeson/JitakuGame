@@ -43,7 +43,8 @@ matches it, so voiceover needs no per-line wiring. Set the entrytag format in th
 Manager to **Title_ActorName_ID** and leave it alone forever - changing the format renames
 every file and orphans every recording.
 
-Voiceover lives in `Assets/Audio/VO/<Actor>/<entrytag>.wav`.
+Voiceover lives in `Assets/Audio/VO/Resources/<entrytag>.wav`. The Dialogue Manager
+entrytag format is **ConversationTitle_EntryID** and must not change after recording starts.
 
 Recording format: 48 kHz, 24-bit mono WAV. Keep the raw takes outside the repo; commit only
 the edited final clips, which Git LFS then tracks.

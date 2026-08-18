@@ -21,6 +21,16 @@ namespace Jitaku.Game.Exploration
 
         public LocationDefinition Definition => definition;
 
+        private void OnEnable()
+        {
+            if (!Application.isPlaying || definition == null)
+            {
+                return;
+            }
+
+            ApplyCamera();
+        }
+
         private void Start()
         {
             if (definition == null)
@@ -29,7 +39,11 @@ namespace Jitaku.Game.Exploration
                 return;
             }
 
-            ApplyCamera();
+            if (!Application.isPlaying)
+            {
+                return;
+            }
+
             ApplyAmbientAudio();
             PlacePlayer();
 

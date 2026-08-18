@@ -1,0 +1,1083 @@
+﻿<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<Export xmlns="http://www.articy.com/schemas/articydraft/4.0/XmlContentExport_FullProject.xsd" Version="3.1" CreatorTool="articy:draft" CreatorVersion="4.3.14" CreatedOn="2026-08-18T14:18:33Z">
+  <Settings>
+    <ExportMarkup>1</ExportMarkup>
+    <ExportQueries>1</ExportQueries>
+    <WriteNamespace>1</WriteNamespace>
+    <WriteAllVariables>0</WriteAllVariables>
+  </Settings>
+  <Content>
+    <Project Id="0x0100000000000001">
+      <DisplayName>Jitaku</DisplayName>
+      <TechnicalName>Jitaku</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037927937</Url>
+    </Project>
+    <ProjectSettings Id="0x03000000F917511B">
+      <FlowSettings>
+        <BuiltInScriptSupport>1</BuiltInScriptSupport>
+        <GridSize>25</GridSize>
+        <GridSizeEnforced>0</GridSizeEnforced>
+        <SpacingHorizontal>50</SpacingHorizontal>
+        <SpacingVertical>50</SpacingVertical>
+        <SpacingEnforced>0</SpacingEnforced>
+      </FlowSettings>
+      <JourneySettings>
+        <BackgroundImageMode>FromNode</BackgroundImageMode>
+        <BackgroundImagePositioningMode>Filling</BackgroundImagePositioningMode>
+        <BackgroundColorMode>Custom</BackgroundColorMode>
+        <BackgroundColor>#798F93</BackgroundColor>
+        <BackgroundColorGradientMode>On</BackgroundColorGradientMode>
+        <PlayAudioSampleMode>On</PlayAudioSampleMode>
+        <Duration>10</Duration>
+        <TransitionMode>Animated</TransitionMode>
+      </JourneySettings>
+      <LocationSettings>
+        <ShowDisplayNameForZone>1</ShowDisplayNameForZone>
+        <DropShadowForZone>1</DropShadowForZone>
+        <DisplayNameSizeForZone>11</DisplayNameSizeForZone>
+        <DisplayNameColorForZone>#FFFFFF</DisplayNameColorForZone>
+        <ShowDisplayNameForPath>1</ShowDisplayNameForPath>
+        <DropShadowForPath>1</DropShadowForPath>
+        <DisplayNameSizeForPath>11</DisplayNameSizeForPath>
+        <DisplayNameColorForPath>#FFFFFF</DisplayNameColorForPath>
+        <ShowDisplayNameForImage>0</ShowDisplayNameForImage>
+        <DropShadowForImage>1</DropShadowForImage>
+        <DisplayNameSizeForImage>11</DisplayNameSizeForImage>
+        <DisplayNameColorForImage>#FFFFFF</DisplayNameColorForImage>
+        <ShowDisplayNameForSpot>1</ShowDisplayNameForSpot>
+        <DropShadowForSpot>1</DropShadowForSpot>
+        <DisplayNameColorForSpot>#FFFFFF</DisplayNameColorForSpot>
+        <SpotStyleKind>Flag</SpotStyleKind>
+        <SpotStyleSize>Large</SpotStyleSize>
+        <ShowDisplayNameForLink>1</ShowDisplayNameForLink>
+        <DropShadowForLink>1</DropShadowForLink>
+        <DisplayNameColorForLink>#FFFFFF</DisplayNameColorForLink>
+        <LinkStyleKind>PreviewImage</LinkStyleKind>
+        <LinkStyleSize>Large</LinkStyleSize>
+        <DropShadowForText>1</DropShadowForText>
+      </LocationSettings>
+      <ExternalApplications/>
+      <LanguageSetup>
+        <Language>
+          <IsoName>en-US</IsoName>
+          <DisplayName>English (United States)</DisplayName>
+          <IsPrimary>1</IsPrimary>
+          <IsCustom>0</IsCustom>
+          <LanguageId>127</LanguageId>
+          <IsVoiceOver>0</IsVoiceOver>
+        </Language>
+      </LanguageSetup>
+    </ProjectSettings>
+    <Assets Id="0x030000004C3DAF54">
+      <DisplayName>Assets</DisplayName>
+      <Color>#C8E2E7</Color>
+    </Assets>
+    <AssetsUserFolder Id="0x0100000000000114">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Images</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ufo_2B2BBAEE</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x2B2BBAEE</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928212</Url>
+    </AssetsUserFolder>
+    <AssetsUserFolder Id="0x0100000000000116">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Videos</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ufo_5C52B4BD</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x5C52B4BD</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928214</Url>
+    </AssetsUserFolder>
+    <AssetsUserFolder Id="0x0100000000000118">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Audio</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ufo_7D12532C</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x7D12532C</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928216</Url>
+    </AssetsUserFolder>
+    <AssetsUserFolder Id="0x010000000000011A">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Documents</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ufo_9E5CC13A</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x9E5CC13A</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928218</Url>
+    </AssetsUserFolder>
+    <AssetsUserFolder Id="0x010000000000011C">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Miscellaneous</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ufo_BCC777B7</TechnicalName>
+      <ExternalId/>
+      <ShortId>0xBCC777B7</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928220</Url>
+    </AssetsUserFolder>
+    <Documents Id="0x03000000103AA2F0">
+      <DisplayName>Documents</DisplayName>
+      <Color>#C8E2E7</Color>
+    </Documents>
+    <Entities Id="0x03000000AC61A2B3">
+      <DisplayName>Entities</DisplayName>
+      <Color>#C8E2E7</Color>
+    </Entities>
+    <EntitiesUserFolder Id="0x010000000000017F">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress">Characters</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ufo_6F454D52</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x6F454D52</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928319</Url>
+    </EntitiesUserFolder>
+    <EntitiesUserFolder Id="0x0100000000000188">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress">NPCs</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ufo_E857754F</TechnicalName>
+      <ExternalId/>
+      <ShortId>0xE857754F</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928328</Url>
+    </EntitiesUserFolder>
+    <Features Id="0x03000000D2404DC0">
+      <DisplayName>Features</DisplayName>
+      <Color>#C8E2E7</Color>
+    </Features>
+    <Flow Id="0x0300000043CE43F7">
+      <DisplayName>Flow</DisplayName>
+      <Color>#C8E2E7</Color>
+    </Flow>
+    <GlobalVariables Id="0x030000002B4F4C54">
+      <DisplayName>Global Variables</DisplayName>
+      <Color>#C8E2E7</Color>
+    </GlobalVariables>
+    <Journeys Id="0x03000000236F7272">
+      <DisplayName>Journeys</DisplayName>
+      <Color>#C8E2E7</Color>
+    </Journeys>
+    <Locations Id="0x030000003140D3AC">
+      <DisplayName>Locations</DisplayName>
+      <Color>#C8E2E7</Color>
+    </Locations>
+    <ObjectTemplates Id="0x0300000029CF057C">
+      <DisplayName>Template Design</DisplayName>
+      <Color>#C8E2E7</Color>
+    </ObjectTemplates>
+    <ObjectTemplates Id="0x030000009AF68DCD">
+      <DisplayName>Templates</DisplayName>
+      <Color>#C8E2E7</Color>
+    </ObjectTemplates>
+    <PropertyTemplates Id="0x030000002C0951AE">
+      <DisplayName>Property Definitions</DisplayName>
+      <Color>#C8E2E7</Color>
+    </PropertyTemplates>
+    <TypedObjectTemplates Id="0x0300000078B45A71">
+      <DisplayName>Entities</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x030000006D1BC275">
+      <DisplayName>Flow Fragments</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x03000000030B5ACF">
+      <DisplayName>Dialogue Fragments</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x030000008DD5C0F2">
+      <DisplayName>Dialogues</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x0300000092CF598E">
+      <DisplayName>Locations</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x0300000030635118">
+      <DisplayName>Assets</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x03000000A715C057">
+      <DisplayName>Zones</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x030000005314E813">
+      <DisplayName>Paths</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x030000004264B29C">
+      <DisplayName>Spots</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x03000000FB371D5C">
+      <DisplayName>Links</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x0300000013DF3A1A">
+      <DisplayName>Hubs</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x03000000ADA9FA17">
+      <DisplayName>Jumps</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x03000000ECC00F83">
+      <DisplayName>Documents</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x03000000F514339C">
+      <DisplayName>Texts</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x0300000096812FC1">
+      <DisplayName>Texts (in locations)</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x03000000CC5A07F0">
+      <DisplayName>Images (in locations)</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x03000000DCC67F9D">
+      <DisplayName>Conditions</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedObjectTemplates Id="0x03000000BA022E2F">
+      <DisplayName>Instructions</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedObjectTemplates>
+    <TypedPropertyTemplates Id="0x030000006E2C178B">
+      <DisplayName>Numbers</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedPropertyTemplates>
+    <TypedPropertyTemplates Id="0x03000000BB12F1B8">
+      <DisplayName>Booleans</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedPropertyTemplates>
+    <TypedPropertyTemplates Id="0x030000006F82D78E">
+      <DisplayName>Texts</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedPropertyTemplates>
+    <TypedPropertyTemplates Id="0x0300000037DCE3F0">
+      <DisplayName>Drop-down lists</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedPropertyTemplates>
+    <TypedPropertyTemplates Id="0x030000003630A240">
+      <DisplayName><![CDATA[Slots & Strips]]></DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedPropertyTemplates>
+    <TypedPropertyTemplates Id="0x03000000D745C449">
+      <DisplayName>Scripts</DisplayName>
+      <Color>#C8E2E7</Color>
+    </TypedPropertyTemplates>
+    <Asset Id="0x0100000000000185">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Capture</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ast_2D8F28A4</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x2D8F28A4</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928325</Url>
+      <Features Count="0"/>
+      <PreviewImage IdRef="0x0100000000000185" Mode="Auto">
+        <ViewBox MinX="0" MinY="0" MaxX="0" MaxY="0"/>
+      </PreviewImage>
+      <AssetFilename>Capture(0085).JPG</AssetFilename>
+      <AssetPath>Assets\Partition(76d60d30-e8ca-4199-a26e-00358d62b0bd)\</AssetPath>
+      <OriginalSource>file:///C:/Users/Justin/Pictures/Capture.JPG</OriginalSource>
+    </Asset>
+    <Asset Id="0x01000000000001F4">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Vezper</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ast_9B243FE5</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x9B243FE5</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928436</Url>
+      <Features Count="0"/>
+      <PreviewImage IdRef="0x01000000000001F4" Mode="Auto">
+        <ViewBox MinX="0" MinY="0" MaxX="0" MaxY="0"/>
+      </PreviewImage>
+      <AssetFilename>Vezper(00F4).png</AssetFilename>
+      <AssetPath>Assets\Partition(76d60d30-e8ca-4199-a26e-00358d62b0bd)\</AssetPath>
+      <OriginalSource><![CDATA[file:///C:/Users/Justin/Desktop/D&D/Vezper.png]]></OriginalSource>
+    </Asset>
+    <Condition Id="0x010000000000021D">
+      <DisplayName><![CDATA[SkillCheck("Persuasion", 12)]]></DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Cnd_4DB7B2A2</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x4DB7B2A2</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928477</Url>
+      <Features Count="0"/>
+      <Expression><![CDATA[SkillCheck("Persuasion", 12)]]></Expression>
+      <Pins Count="3">
+        <Pin Id="0x010000000000021F" Index="0" Semantic="Input">
+          <Expression/>
+        </Pin>
+        <Pin Id="0x0100000000000220" Index="0" Semantic="Output">
+          <Expression/>
+        </Pin>
+        <Pin Id="0x0100000000000221" Index="1" Semantic="Output">
+          <Expression/>
+        </Pin>
+      </Pins>
+      <Position X="1600" Y="775"/>
+      <Size Width="225" Height="100"/>
+      <ZIndex>7</ZIndex>
+    </Condition>
+    <Connection Id="0x0100000000000222">
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Con_F06AC2ED</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928482</Url>
+      <Label/>
+      <Source IdRef="0x0100000000000216" PinRef="0x010000000000021A"/>
+      <Target IdRef="0x010000000000021D" PinRef="0x010000000000021F"/>
+      <ShowLabel>0</ShowLabel>
+    </Connection>
+    <Connection Id="0x0100000000000228">
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Con_F0E64FAB</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928488</Url>
+      <Label/>
+      <Source IdRef="0x010000000000021D" PinRef="0x0100000000000220"/>
+      <Target IdRef="0x0100000000000223" PinRef="0x0100000000000226"/>
+      <ShowLabel>0</ShowLabel>
+    </Connection>
+    <Connection Id="0x010000000000022F">
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Con_CD33C6FC</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928495</Url>
+      <Label/>
+      <Source IdRef="0x010000000000021D" PinRef="0x0100000000000221"/>
+      <Target IdRef="0x010000000000022A" PinRef="0x010000000000022D"/>
+      <ShowLabel>0</ShowLabel>
+    </Connection>
+    <Connection Id="0x0100000000000231">
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Con_1E477A0B</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928497</Url>
+      <Label/>
+      <Source IdRef="0x0100000000000202" PinRef="0x0100000000000206"/>
+      <Target IdRef="0x010000000000020E" PinRef="0x0100000000000211"/>
+      <ShowLabel>0</ShowLabel>
+    </Connection>
+    <Connection Id="0x0100000000000232">
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Con_0CB6069A</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928498</Url>
+      <Label/>
+      <Source IdRef="0x0100000000000202" PinRef="0x0100000000000206"/>
+      <Target IdRef="0x0100000000000216" PinRef="0x0100000000000219"/>
+      <ShowLabel>0</ShowLabel>
+    </Connection>
+    <Connection Id="0x0100000000000238">
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Con_D8D09BE0</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928504</Url>
+      <Label/>
+      <Source IdRef="0x010000000000020E" PinRef="0x0100000000000212"/>
+      <Target IdRef="0x0100000000000233" PinRef="0x0100000000000236"/>
+      <ShowLabel>0</ShowLabel>
+    </Connection>
+    <Connection Id="0x010000000000023E">
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Con_54F21937</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928510</Url>
+      <Label/>
+      <Source IdRef="0x0100000000000156" PinRef="0x0100000000000159"/>
+      <Target IdRef="0x0100000000000202" PinRef="0x0100000000000205"/>
+      <ShowLabel>0</ShowLabel>
+    </Connection>
+    <Dialogue Id="0x0100000000000156">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress">conv_dockyard_watchman</LocalizedString>
+      </DisplayName>
+      <Text Count="1" HasMarkup="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress"> Xavien encounters the dock worker</LocalizedString>
+      </Text>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Dlg_F53336C1</TechnicalName>
+      <ExternalId/>
+      <ShortId>0xF53336C1</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928278</Url>
+      <Features Count="0"/>
+      <References Count="2">
+        <Reference IdRef="0x0100000000000181"/>
+        <Reference IdRef="0x010000000000018A"/>
+      </References>
+      <Pins Count="2">
+        <Pin Id="0x0100000000000159" Index="0" Semantic="Input">
+          <Expression/>
+        </Pin>
+        <Pin Id="0x010000000000015A" Index="0" Semantic="Output">
+          <Expression/>
+        </Pin>
+      </Pins>
+      <Position X="117" Y="150"/>
+      <Size Width="291" Height="200"/>
+      <ZIndex>0</ZIndex>
+    </Dialogue>
+    <DialogueFragment Id="0x0100000000000202">
+      <DisplayName><![CDATA[Guard: "Dock's closed. Come back when the t..."]]></DisplayName>
+      <Text Count="1" HasMarkup="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated"><![CDATA[Dock's closed. Come back when the tide's in.]]></LocalizedString>
+      </Text>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>DFr_B53AD68C</TechnicalName>
+      <ExternalId/>
+      <ShortId>0xB53AD68C</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928450</Url>
+      <Features Count="0"/>
+      <Pins Count="2">
+        <Pin Id="0x0100000000000205" Index="0" Semantic="Input">
+          <Expression/>
+        </Pin>
+        <Pin Id="0x0100000000000206" Index="0" Semantic="Output">
+          <Expression><![CDATA[met.watchman = true;
+]]></Expression>
+        </Pin>
+      </Pins>
+      <Position X="700" Y="600"/>
+      <Size Width="225" Height="200"/>
+      <ZIndex>0</ZIndex>
+      <Speaker IdRef="0x010000000000018A"/>
+      <StageDirections/>
+      <MenuText Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress"/>
+      </MenuText>
+    </DialogueFragment>
+    <DialogueFragment Id="0x010000000000020E">
+      <DisplayName><![CDATA[Xavien: "..."]]></DisplayName>
+      <Text Count="1" HasMarkup="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress"/>
+      </Text>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>DFr_75F810DA</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x75F810DA</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928462</Url>
+      <Features Count="0"/>
+      <Pins Count="2">
+        <Pin Id="0x0100000000000211" Index="0" Semantic="Input">
+          <Expression/>
+        </Pin>
+        <Pin Id="0x0100000000000212" Index="0" Semantic="Output">
+          <Expression/>
+        </Pin>
+      </Pins>
+      <Position X="1275" Y="500"/>
+      <Size Width="225" Height="200"/>
+      <ZIndex>3</ZIndex>
+      <Speaker IdRef="0x0100000000000181"/>
+      <StageDirections/>
+      <MenuText Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated"><![CDATA[I'll come back later.]]></LocalizedString>
+      </MenuText>
+    </DialogueFragment>
+    <DialogueFragment Id="0x0100000000000216">
+      <DisplayName><![CDATA[Xavien: "..."]]></DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>DFr_D75A6631</TechnicalName>
+      <ExternalId/>
+      <ShortId>0xD75A6631</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928470</Url>
+      <Features Count="0"/>
+      <Pins Count="2">
+        <Pin Id="0x0100000000000219" Index="0" Semantic="Input">
+          <Expression/>
+        </Pin>
+        <Pin Id="0x010000000000021A" Index="0" Semantic="Output">
+          <Expression/>
+        </Pin>
+      </Pins>
+      <Position X="1275" Y="725"/>
+      <Size Width="225" Height="200"/>
+      <ZIndex>5</ZIndex>
+      <Speaker IdRef="0x0100000000000181"/>
+      <StageDirections/>
+      <MenuText Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated"><![CDATA[I think you'll find it's open for me.]]></LocalizedString>
+      </MenuText>
+    </DialogueFragment>
+    <DialogueFragment Id="0x0100000000000223">
+      <DisplayName><![CDATA[Guard: "…fine. Don't touch anything."]]></DisplayName>
+      <Text Count="1" HasMarkup="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated"><![CDATA[…fine. Don't touch anything.]]></LocalizedString>
+      </Text>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>DFr_17B0558F</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x17B0558F</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928483</Url>
+      <Features Count="0"/>
+      <Pins Count="2">
+        <Pin Id="0x0100000000000226" Index="0" Semantic="Input">
+          <Expression/>
+        </Pin>
+        <Pin Id="0x0100000000000227" Index="0" Semantic="Output">
+          <Expression/>
+        </Pin>
+      </Pins>
+      <Position X="1900" Y="500"/>
+      <Size Width="225" Height="200"/>
+      <ZIndex>9</ZIndex>
+      <Speaker IdRef="0x010000000000018A"/>
+      <StageDirections/>
+      <MenuText Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress"/>
+      </MenuText>
+    </DialogueFragment>
+    <DialogueFragment Id="0x010000000000022A">
+      <DisplayName><![CDATA[Guard: "He doesn't move. You've misjudged h..."]]></DisplayName>
+      <Text Count="1" HasMarkup="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated"><![CDATA[He doesn't move. You've misjudged him.]]></LocalizedString>
+      </Text>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>DFr_8AAECC3D</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x8AAECC3D</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928490</Url>
+      <Features Count="0"/>
+      <Pins Count="2">
+        <Pin Id="0x010000000000022D" Index="0" Semantic="Input">
+          <Expression/>
+        </Pin>
+        <Pin Id="0x010000000000022E" Index="0" Semantic="Output">
+          <Expression/>
+        </Pin>
+      </Pins>
+      <Position X="1900" Y="750"/>
+      <Size Width="225" Height="200"/>
+      <ZIndex>11</ZIndex>
+      <Speaker IdRef="0x010000000000018A"/>
+      <StageDirections/>
+      <MenuText Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress"/>
+      </MenuText>
+    </DialogueFragment>
+    <DialogueFragment Id="0x0100000000000233">
+      <DisplayName><![CDATA[Guard: "Do what you will."]]></DisplayName>
+      <Text Count="1" HasMarkup="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Do what you will.</LocalizedString>
+      </Text>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>DFr_CDA5E7C7</TechnicalName>
+      <ExternalId/>
+      <ShortId>0xCDA5E7C7</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928499</Url>
+      <Features Count="0"/>
+      <Pins Count="2">
+        <Pin Id="0x0100000000000236" Index="0" Semantic="Input">
+          <Expression/>
+        </Pin>
+        <Pin Id="0x0100000000000237" Index="0" Semantic="Output">
+          <Expression/>
+        </Pin>
+      </Pins>
+      <Position X="1600" Y="500"/>
+      <Size Width="225" Height="200"/>
+      <ZIndex>11</ZIndex>
+      <Speaker IdRef="0x010000000000018A"/>
+      <StageDirections/>
+      <MenuText Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress"/>
+      </MenuText>
+    </DialogueFragment>
+    <Entity Id="0x0100000000000181" ObjectTemplateReference="0x01000000000000A9" ObjectTemplateReferenceName="DefaultMainCharacterTemplate">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress">Xavien</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ntt_9026CC77</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x9026CC77</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928321</Url>
+      <Features Count="2">
+        <Feature Name="DefaultExtendedCharacterFeature" IdRef="0x0100000000000051">
+          <Properties Count="6">
+            <String Name="Motivation"/>
+            <String Name="InnerConflict"/>
+            <String Name="Skills"/>
+            <String Name="Fears"/>
+            <String Name="Habits"/>
+            <String Name="FurtherDetails"/>
+          </Properties>
+        </Feature>
+        <Feature Name="DefaultBasicCharacterFeature" IdRef="0x010000000000000F">
+          <Properties Count="9">
+            <Number Name="Age"/>
+            <String Name="Species"/>
+            <String Name="BornIn"/>
+            <Enum Name="Sex"/>
+            <String Name="Occupation"/>
+            <String Name="Accent"/>
+            <String Name="Personality"/>
+            <String Name="Appearance"/>
+            <Boolean Name="IsPlayer">1</Boolean>
+          </Properties>
+        </Feature>
+      </Features>
+      <References Count="0"/>
+      <PreviewImage IdRef="0x0100000000000185" Mode="FromAsset">
+        <ViewBox MinX="0" MinY="0" MaxX="0" MaxY="0"/>
+      </PreviewImage>
+    </Entity>
+    <Entity Id="0x010000000000018A" ObjectTemplateReference="0x0100000000000148" ObjectTemplateReferenceName="Watchman">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress">Guard</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Ntt_D1C1EF1E</TechnicalName>
+      <ExternalId/>
+      <ShortId>0xD1C1EF1E</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928330</Url>
+      <Features Count="0"/>
+      <References Count="0"/>
+      <PreviewImage IdRef="0x01000000000001F4" Mode="FromAsset">
+        <ViewBox MinX="0" MinY="0" MaxX="0" MaxY="0"/>
+      </PreviewImage>
+    </Entity>
+    <FeatureDefinition Id="0x010000000000000F">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Basic Character Properties</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>DefaultBasicCharacterFeature</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037927951</Url>
+      <PropertyDefinitions Count="9">
+        <PropertyDefinitionRef IdRef="0x0100000000000011"/>
+        <PropertyDefinitionRef IdRef="0x0100000000000018"/>
+        <PropertyDefinitionRef IdRef="0x010000000000001F"/>
+        <PropertyDefinitionRef IdRef="0x0100000000000026"/>
+        <PropertyDefinitionRef IdRef="0x0100000000000035"/>
+        <PropertyDefinitionRef IdRef="0x010000000000003C"/>
+        <PropertyDefinitionRef IdRef="0x0100000000000043"/>
+        <PropertyDefinitionRef IdRef="0x010000000000004A"/>
+        <PropertyDefinitionRef IdRef="0x0100000000000281"/>
+      </PropertyDefinitions>
+    </FeatureDefinition>
+    <FeatureDefinition Id="0x0100000000000051">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Extended Character Properties</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>DefaultExtendedCharacterFeature</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928017</Url>
+      <PropertyDefinitions Count="6">
+        <PropertyDefinitionRef IdRef="0x0100000000000053"/>
+        <PropertyDefinitionRef IdRef="0x010000000000005A"/>
+        <PropertyDefinitionRef IdRef="0x0100000000000061"/>
+        <PropertyDefinitionRef IdRef="0x0100000000000068"/>
+        <PropertyDefinitionRef IdRef="0x010000000000006F"/>
+        <PropertyDefinitionRef IdRef="0x0100000000000076"/>
+      </PropertyDefinitions>
+    </FeatureDefinition>
+    <FeatureDefinition Id="0x0100000000000125">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress">Character Info</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>CharacterInfo</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928229</Url>
+      <PropertyDefinitions Count="3">
+        <PropertyDefinitionRef IdRef="0x0100000000000129"/>
+        <PropertyDefinitionRef IdRef="0x0100000000000130"/>
+        <PropertyDefinitionRef IdRef="0x0100000000000136"/>
+      </PropertyDefinitions>
+    </FeatureDefinition>
+    <FeatureDefinition Id="0x010000000000013C">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress">GameLocation</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>unity_location_id</TechnicalName>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928252</Url>
+      <PropertyDefinitions Count="1">
+        <PropertyDefinitionRef IdRef="0x0100000000000140"/>
+      </PropertyDefinitions>
+    </FeatureDefinition>
+    <ObjectTemplateDefinition Id="0x010000000000007F">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Supporting characters</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>DefaultSupportingCharacterTemplate</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x6CCFF87F</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928063</Url>
+      <FeatureDefinitions Count="1">
+        <FeatureDefinitionRef IdRef="0x010000000000000F"/>
+      </FeatureDefinitions>
+    </ObjectTemplateDefinition>
+    <ObjectTemplateDefinition Id="0x01000000000000A9">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="Outdated">Main characters</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>DefaultMainCharacterTemplate</TechnicalName>
+      <ExternalId/>
+      <ShortId>0x9167C083</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928105</Url>
+      <FeatureDefinitions Count="2">
+        <FeatureDefinitionRef IdRef="0x010000000000000F"/>
+        <FeatureDefinitionRef IdRef="0x0100000000000051"/>
+      </FeatureDefinitions>
+    </ObjectTemplateDefinition>
+    <ObjectTemplateDefinition Id="0x0100000000000148">
+      <DisplayName Count="1">
+        <Remarks/>
+        <LocalizedString Lang="en-US" TextState="InProgress">Watchman</LocalizedString>
+      </DisplayName>
+      <Color>#C8E2E7</Color>
+      <TechnicalName>Watchman</TechnicalName>
+      <ExternalId/>
+      <ShortId>0xBA0F45E2</ShortId>
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928264</Url>
+      <FeatureDefinitions Count="0"/>
+    </ObjectTemplateDefinition>
+    <BooleanPropertyDefinition Id="0x030000000759BA31">
+      <IsMandatory>0</IsMandatory>
+    </BooleanPropertyDefinition>
+    <NumberPropertyDefinition Id="0x03000000BB84646C">
+      <IsMandatory>0</IsMandatory>
+      <DisplayThousandsSeparator>0</DisplayThousandsSeparator>
+    </NumberPropertyDefinition>
+    <TextPropertyDefinition Id="0x0300000069DB68B1">
+      <IsMandatory>0</IsMandatory>
+      <IsLocalized>0</IsLocalized>
+      <HasVoiceOver>0</HasVoiceOver>
+      <AllowsLinebreaks>0</AllowsLinebreaks>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x03000000BC9B4687">
+      <IsMandatory>0</IsMandatory>
+      <IsLocalized>1</IsLocalized>
+      <HasVoiceOver>0</HasVoiceOver>
+      <AllowsLinebreaks>1</AllowsLinebreaks>
+    </TextPropertyDefinition>
+    <EnumerationPropertyDefinition Id="0x030000000D3CFAD3">
+      <IsMandatory>0</IsMandatory>
+      <IsLocalized>0</IsLocalized>
+    </EnumerationPropertyDefinition>
+    <ReferenceSlotPropertyDefinition Id="0x0300000035A1BEB5">
+      <IsMandatory>0</IsMandatory>
+      <ObjectTypes Count="19">
+        <ObjectType Type="FlowFragment" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Dialogue" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="DialogueFragment" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Condition" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Instruction" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Hub" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Jump" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Entity" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Location" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Link" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Path" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Spot" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Zone" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="LocationText" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="LocationImage" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Document" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="TextObject" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Journey" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="0"/>
+        <ObjectType Type="Asset" AllowUnsetTemplate="1" AllowAllTemplates="1" Count="5">
+          <AllowedCategory Name="Image"/>
+          <AllowedCategory Name="Video"/>
+          <AllowedCategory Name="Audio"/>
+          <AllowedCategory Name="Document"/>
+          <AllowedCategory Name="Misc"/>
+        </ObjectType>
+      </ObjectTypes>
+    </ReferenceSlotPropertyDefinition>
+    <NumberPropertyDefinition Id="0x0100000000000011" BasedOn="0x03000000BB84646C">
+      <DisplayName/>
+      <TechnicalName>Age</TechnicalName>
+    </NumberPropertyDefinition>
+    <TextPropertyDefinition Id="0x0100000000000018" BasedOn="0x0300000069DB68B1">
+      <DisplayName/>
+      <TechnicalName>Species</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x010000000000001F" BasedOn="0x0300000069DB68B1">
+      <DisplayName/>
+      <TechnicalName>BornIn</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <EnumerationPropertyDefinition Id="0x0100000000000026" BasedOn="0x030000000D3CFAD3">
+      <DisplayName/>
+      <TechnicalName>Sex</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+      <Values Count="3">
+        <EnumValue>
+          <Value>0</Value>
+          <TechnicalName>Male</TechnicalName>
+          <DisplayName Count="1">
+            <Remarks/>
+            <LocalizedString Lang="en-US" TextState="Outdated">Male</LocalizedString>
+          </DisplayName>
+        </EnumValue>
+        <EnumValue>
+          <Value>1</Value>
+          <TechnicalName>Female</TechnicalName>
+          <DisplayName Count="1">
+            <Remarks/>
+            <LocalizedString Lang="en-US" TextState="Outdated">Female</LocalizedString>
+          </DisplayName>
+        </EnumValue>
+        <EnumValue>
+          <Value>2</Value>
+          <TechnicalName>Unknown</TechnicalName>
+          <DisplayName Count="1">
+            <Remarks/>
+            <LocalizedString Lang="en-US" TextState="Outdated">Unknown</LocalizedString>
+          </DisplayName>
+        </EnumValue>
+      </Values>
+    </EnumerationPropertyDefinition>
+    <TextPropertyDefinition Id="0x0100000000000035" BasedOn="0x0300000069DB68B1">
+      <DisplayName/>
+      <TechnicalName>Occupation</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x010000000000003C" BasedOn="0x0300000069DB68B1">
+      <DisplayName/>
+      <TechnicalName>Accent</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x0100000000000043" BasedOn="0x03000000BC9B4687">
+      <DisplayName/>
+      <TechnicalName>Personality</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x010000000000004A" BasedOn="0x03000000BC9B4687">
+      <DisplayName/>
+      <TechnicalName>Appearance</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <BooleanPropertyDefinition Id="0x0100000000000281" BasedOn="0x030000000759BA31">
+      <DisplayName/>
+      <TechnicalName>IsPlayer</TechnicalName>
+    </BooleanPropertyDefinition>
+    <TextPropertyDefinition Id="0x0100000000000053" BasedOn="0x03000000BC9B4687">
+      <DisplayName/>
+      <TechnicalName>Motivation</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x010000000000005A" BasedOn="0x03000000BC9B4687">
+      <DisplayName/>
+      <TechnicalName>InnerConflict</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x0100000000000061" BasedOn="0x03000000BC9B4687">
+      <DisplayName/>
+      <TechnicalName>Skills</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x0100000000000068" BasedOn="0x03000000BC9B4687">
+      <DisplayName/>
+      <TechnicalName>Fears</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x010000000000006F" BasedOn="0x03000000BC9B4687">
+      <DisplayName/>
+      <TechnicalName>Habits</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x0100000000000076" BasedOn="0x03000000BC9B4687">
+      <DisplayName/>
+      <TechnicalName>FurtherDetails</TechnicalName>
+      <IsLocalized>1</IsLocalized>
+    </TextPropertyDefinition>
+    <TextPropertyDefinition Id="0x0100000000000129" BasedOn="0x0300000069DB68B1">
+      <DisplayName/>
+      <TechnicalName>voice_actor</TechnicalName>
+    </TextPropertyDefinition>
+    <BooleanPropertyDefinition Id="0x0100000000000130" BasedOn="0x030000000759BA31">
+      <DisplayName/>
+      <TechnicalName>is_party_voice</TechnicalName>
+    </BooleanPropertyDefinition>
+    <ReferenceSlotPropertyDefinition Id="0x0100000000000136" BasedOn="0x0300000035A1BEB5">
+      <DisplayName/>
+      <TechnicalName>portrait</TechnicalName>
+    </ReferenceSlotPropertyDefinition>
+    <TextPropertyDefinition Id="0x0100000000000140" BasedOn="0x0300000069DB68B1">
+      <DisplayName/>
+      <TechnicalName>unity_location_id</TechnicalName>
+    </TextPropertyDefinition>
+    <VariableSet Id="0x010000000000011E">
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928222</Url>
+      <TechnicalName>quest</TechnicalName>
+      <Description/>
+      <Variables Count="0"/>
+    </VariableSet>
+    <VariableSet Id="0x010000000000011F">
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928223</Url>
+      <TechnicalName>world</TechnicalName>
+      <Description/>
+      <Variables Count="0"/>
+    </VariableSet>
+    <VariableSet Id="0x0100000000000120">
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928224</Url>
+      <TechnicalName>player</TechnicalName>
+      <Description/>
+      <Variables Count="0"/>
+    </VariableSet>
+    <VariableSet Id="0x0100000000000121">
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928225</Url>
+      <TechnicalName>rep</TechnicalName>
+      <Description/>
+      <Variables Count="0"/>
+    </VariableSet>
+    <VariableSet Id="0x0100000000000122">
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928226</Url>
+      <TechnicalName>met</TechnicalName>
+      <Description/>
+      <Variables Count="1">
+        <Variable>
+          <TechnicalName>watchman</TechnicalName>
+          <Description/>
+          <DataType>Boolean</DataType>
+          <DefaultValue>False</DefaultValue>
+        </Variable>
+      </Variables>
+    </VariableSet>
+    <VariableSet Id="0x0100000000000123">
+      <Url>articy://localhost/view/e5543733-7a02-4849-8d60-db2f8b3bff89/72057594037928227</Url>
+      <TechnicalName>combat</TechnicalName>
+      <Description/>
+      <Variables Count="0"/>
+    </VariableSet>
+  </Content>
+  <Hierarchy>
+    <Node IdRef="0x0100000000000001" Type="Project">
+      <Node IdRef="0x0300000043CE43F7" Type="Flow">
+        <Node IdRef="0x0100000000000156" Type="Dialogue">
+          <Node IdRef="0x0100000000000202" Type="DialogueFragment"/>
+          <Node IdRef="0x010000000000020E" Type="DialogueFragment"/>
+          <Node IdRef="0x0100000000000216" Type="DialogueFragment"/>
+          <Node IdRef="0x010000000000021D" Type="Condition"/>
+          <Node IdRef="0x0100000000000222" Type="Connection"/>
+          <Node IdRef="0x0100000000000223" Type="DialogueFragment"/>
+          <Node IdRef="0x0100000000000228" Type="Connection"/>
+          <Node IdRef="0x010000000000022A" Type="DialogueFragment"/>
+          <Node IdRef="0x010000000000022F" Type="Connection"/>
+          <Node IdRef="0x0100000000000231" Type="Connection"/>
+          <Node IdRef="0x0100000000000232" Type="Connection"/>
+          <Node IdRef="0x0100000000000233" Type="DialogueFragment"/>
+          <Node IdRef="0x0100000000000238" Type="Connection"/>
+          <Node IdRef="0x010000000000023E" Type="Connection"/>
+        </Node>
+      </Node>
+      <Node IdRef="0x030000003140D3AC" Type="Locations"/>
+      <Node IdRef="0x03000000AC61A2B3" Type="Entities">
+        <Node IdRef="0x010000000000017F" Type="EntitiesUserFolder">
+          <Node IdRef="0x0100000000000181" Type="Entity"/>
+        </Node>
+        <Node IdRef="0x0100000000000188" Type="EntitiesUserFolder">
+          <Node IdRef="0x010000000000018A" Type="Entity"/>
+        </Node>
+      </Node>
+      <Node IdRef="0x030000004C3DAF54" Type="Assets">
+        <Node IdRef="0x0100000000000114" Type="AssetsUserFolder">
+          <Node IdRef="0x0100000000000185" Type="Asset"/>
+          <Node IdRef="0x01000000000001F4" Type="Asset"/>
+        </Node>
+        <Node IdRef="0x0100000000000116" Type="AssetsUserFolder"/>
+        <Node IdRef="0x0100000000000118" Type="AssetsUserFolder"/>
+        <Node IdRef="0x010000000000011A" Type="AssetsUserFolder"/>
+        <Node IdRef="0x010000000000011C" Type="AssetsUserFolder"/>
+      </Node>
+      <Node IdRef="0x03000000F917511B" Type="ProjectSettings"/>
+      <Node IdRef="0x0300000029CF057C" Type="ObjectTemplates">
+        <Node IdRef="0x03000000D2404DC0" Type="Features">
+          <Node IdRef="0x010000000000000F" Type="FeatureDefinition"/>
+          <Node IdRef="0x0100000000000051" Type="FeatureDefinition"/>
+          <Node IdRef="0x0100000000000125" Type="FeatureDefinition"/>
+          <Node IdRef="0x010000000000013C" Type="FeatureDefinition"/>
+        </Node>
+        <Node IdRef="0x030000009AF68DCD" Type="ObjectTemplates">
+          <Node IdRef="0x0300000078B45A71" Type="TypedObjectTemplates">
+            <Node IdRef="0x010000000000007F" Type="ObjectTemplateDefinition"/>
+            <Node IdRef="0x01000000000000A9" Type="ObjectTemplateDefinition"/>
+            <Node IdRef="0x0100000000000148" Type="ObjectTemplateDefinition"/>
+          </Node>
+          <Node IdRef="0x030000006D1BC275" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x03000000030B5ACF" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x030000008DD5C0F2" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x0300000092CF598E" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x0300000030635118" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x03000000A715C057" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x030000005314E813" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x030000004264B29C" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x03000000FB371D5C" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x0300000013DF3A1A" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x03000000ADA9FA17" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x03000000ECC00F83" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x03000000F514339C" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x0300000096812FC1" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x03000000CC5A07F0" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x03000000DCC67F9D" Type="TypedObjectTemplates"/>
+          <Node IdRef="0x03000000BA022E2F" Type="TypedObjectTemplates"/>
+        </Node>
+        <Node IdRef="0x030000002C0951AE" Type="PropertyTemplates">
+          <Node IdRef="0x030000006E2C178B" Type="TypedPropertyTemplates"/>
+          <Node IdRef="0x03000000BB12F1B8" Type="TypedPropertyTemplates"/>
+          <Node IdRef="0x030000006F82D78E" Type="TypedPropertyTemplates"/>
+          <Node IdRef="0x0300000037DCE3F0" Type="TypedPropertyTemplates"/>
+          <Node IdRef="0x030000003630A240" Type="TypedPropertyTemplates"/>
+          <Node IdRef="0x03000000D745C449" Type="TypedPropertyTemplates"/>
+        </Node>
+      </Node>
+      <Node IdRef="0x030000002B4F4C54" Type="GlobalVariables">
+        <Node IdRef="0x010000000000011E" Type="VariableSet"/>
+        <Node IdRef="0x010000000000011F" Type="VariableSet"/>
+        <Node IdRef="0x0100000000000120" Type="VariableSet"/>
+        <Node IdRef="0x0100000000000121" Type="VariableSet"/>
+        <Node IdRef="0x0100000000000122" Type="VariableSet"/>
+        <Node IdRef="0x0100000000000123" Type="VariableSet"/>
+      </Node>
+      <Node IdRef="0x03000000103AA2F0" Type="Documents"/>
+      <Node IdRef="0x03000000236F7272" Type="Journeys"/>
+    </Node>
+  </Hierarchy>
+</Export>

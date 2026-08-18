@@ -3,7 +3,8 @@
     "rootNamespace": "Jitaku.Editor",
     "references": [
         "Jitaku.Rules",
-        "Jitaku.Game"
+        "Jitaku.Game",
+        "DialogueSystem"
     ],
     "includePlatforms": [
         "Editor"

@@ -1,0 +1,18 @@
+---
+description: Do not move backdrop or ground transforms without explicit user approval
+alwaysApply: true
+---
+
+# Location backdrop and ground — hands off unless asked
+
+Never change position, rotation, scale, or orientation of:
+
+- `LocationBackdrop` (painted isometric backdrop)
+- Ground / walk mesh planes (`Ground`, NavMesh collision geometry)
+
+unless the user explicitly requests it or approves a proposed change.
+
+Includes scene YAML edits, `location_*.asset` camera/backdrop coupling, and editor tools
+that reposition the painting (e.g. **Put painting behind walkers**).
+
+Diagnosis without edits is always OK. If a fix requires moving art, propose it first and wait.
