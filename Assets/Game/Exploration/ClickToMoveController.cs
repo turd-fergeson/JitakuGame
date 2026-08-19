@@ -66,6 +66,14 @@ namespace Jitaku.Game.Exploration
 
             foreach (var hit in hits)
             {
+                // The player capsule (and Uriel's mesh, if it has a collider) sits in
+                // front of the ground in the iso camera. Count those hits as the floor
+                // and the agent walks to himself instead of the click.
+                if (hit.collider.transform.IsChildOf(transform))
+                {
+                    continue;
+                }
+
                 var hotspot = hit.collider.GetComponentInParent<InteractionHotspot>();
                 if (hotspot != null)
                 {
