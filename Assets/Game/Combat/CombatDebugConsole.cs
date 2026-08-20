@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using Jitaku.Game.Exploration;
+using Jitaku.Game.UI;
 using Jitaku.Rules.Combat;
 using UnityEngine;
 
@@ -48,7 +49,10 @@ namespace Jitaku.Game.Combat
 
         private void Update()
         {
-            if (!clickToMove || _runner.Encounter == null || _runner.Encounter.IsOver)
+            if (PauseMenuController.IsOpen
+                || !clickToMove
+                || _runner.Encounter == null
+                || _runner.Encounter.IsOver)
             {
                 return;
             }

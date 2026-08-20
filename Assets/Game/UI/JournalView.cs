@@ -34,6 +34,11 @@ namespace Jitaku.Game.UI
         private void Update()
         {
 #if ENABLE_LEGACY_INPUT_MANAGER
+            if (PauseMenuController.IsOpen)
+            {
+                return;
+            }
+
             if (Input.GetKeyDown(toggleKey))
             {
                 _open = !_open;
@@ -43,6 +48,11 @@ namespace Jitaku.Game.UI
 
         private void OnGUI()
         {
+            if (PauseMenuController.IsOpen)
+            {
+                return;
+            }
+
             if (!_open)
             {
                 GUI.Label(new Rect(10, Screen.height - 24, 400, 20), $"[{toggleKey}] journal");

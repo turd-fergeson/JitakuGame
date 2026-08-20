@@ -1,3 +1,4 @@
+using Jitaku.Game.UI;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -34,7 +35,7 @@ namespace Jitaku.Game.Exploration
 
         private void Update()
         {
-            if (!InputEnabled || isometricCamera == null)
+            if (!InputEnabled || isometricCamera == null || PauseMenuController.IsOpen)
             {
                 return;
             }
